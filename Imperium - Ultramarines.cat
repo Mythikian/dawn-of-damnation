@@ -2252,7 +2252,7 @@ the Hit roll.</characteristic>
         </profile>
         <profile name="Command Bastion" id="c14e-567f-cc77-2e8a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, select up to two friendly ADEPTUS ASTARTES INFANTRY units within 12&quot; of this model. Until the start of your next Command phase, those units may re-roll Hit rolls of 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, select up to two friendly ADEPTUS ASTARTES INFANTRY units within 12&quot; of this model. Until the start of your next Command phase, whenever a model in those units makes an attack, they may re-roll Hit rolls of 1.</characteristic>
           </characteristics>
         </profile>
         <profile name="Damaged: 1-5 Wounds Remaining" id="86ad-7037-1372-d17f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -2341,7 +2341,7 @@ the Hit roll.</characteristic>
             <profile name="Imperator Defensive Array" id="ba45-3412-f250-2163" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
-                <characteristic name="A" typeId="3bb-c35f-f54-fb08">18</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">12</characteristic>
                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                 <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
                 <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
@@ -2351,7 +2351,7 @@ the Hit roll.</characteristic>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Imperator Plasma Destructor" id="2a1d-23e6-eb4b-7f4e" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Imperator Heavy Plasma Destroyer" id="2a1d-23e6-eb4b-7f4e" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="12ad-6780-20e4-8b1c" field="selections" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="cea1-523c-72be-f29f" field="selections" scope="parent" shared="true" type="min" value="1"/>
@@ -2361,23 +2361,23 @@ the Hit roll.</characteristic>
             <infoLink name="Hazardous" id="a29a-0fea-6a07-a3fd" hidden="false" targetId="8367-374c-f87-c627" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="➤ Imperator Plasma Destructor - Normal" id="d731-02e2-0408-93c3" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="➤ Imperator Heavy Plasma Destroyer - Normal" id="d731-02e2-0408-93c3" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
-                <characteristic name="Range" typeId="9896-9419-16a1-92fc">48&quot;</characteristic>
-                <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
+                <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3+3</characteristic>
                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
                 <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
                 <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
                 <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
               </characteristics>
             </profile>
-            <profile name="➤ Imperator Plasma Destructor - Supercharge" id="77c3-8c92-5cf6-889e" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="➤ Imperator Heavy Plasma Destroyer - Supercharge" id="77c3-8c92-5cf6-889e" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
-                <characteristic name="Range" typeId="9896-9419-16a1-92fc">48&quot;</characteristic>
-                <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
+                <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3+3</characteristic>
                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                <characteristic name="S" typeId="2229-f494-25db-c5d3">11</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
                 <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
                 <characteristic name="D" typeId="a354-c1c8-a745-f9e3">4</characteristic>
                 <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Hazardous</characteristic>
@@ -2385,16 +2385,13 @@ the Hit roll.</characteristic>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Twin Las-talon" id="a702-461b-9f08-0be9" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Las-talon" id="a702-461b-9f08-0be9" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="ace0-47c0-5ad6-2229" field="selections" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="1cd9-77e6-a3ca-99c5" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
-          <infoLinks>
-            <infoLink name="Twin-linked" id="a9c7-6e47-81e6-d695" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
-          </infoLinks>
           <profiles>
-            <profile name="Twin Las-talon" id="f29c-2334-ae66-8b6c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="Las-talon" id="f29c-2334-ae66-8b6c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
@@ -2403,6 +2400,51 @@ the Hit roll.</characteristic>
                 <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
                 <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+1</characteristic>
                 <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-Linked</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Twin Heavy Bolter" id="6a48-c83e-286a-b4fd" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="94d7-c61f-e32f-7db9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="2573-a88e-cd6d-c313" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Sustained Hits" id="f768-89ad-7931-9f8c" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
+            <infoLink name="Twin-linked" id="81fa-b6b5-74c2-a5b7" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Twin Heavy Bolter" id="f53c-be78-8204-4bef" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
+                <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+                <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 1, Twin-linked</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Volkite Culverin" id="04e5-38ed-1f6c-9a8d" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="ff67-51ca-6b66-96c2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="8d06-cb7a-666e-c0ee" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Devastating Wounds" id="d75a-db9c-3831-1c5d" hidden="false" targetId="be1e-ac8e-1e2c-3528" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Volkite Culverin" id="a25f-4ecd-2ac4-7080" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
+                <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
+                <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds</characteristic>
               </characteristics>
             </profile>
           </profiles>
