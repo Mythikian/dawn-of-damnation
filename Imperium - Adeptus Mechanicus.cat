@@ -11640,38 +11640,48 @@ You must attach this model to a Kastelan Robots unit, even if one or more other 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Hazardous" id="f463-344a-daee-8633" hidden="false" targetId="8367-374c-f87-c627" type="rule"/>
         <infoLink name="Devastating Wounds" id="fb5f-f191-92f9-09d4" hidden="false" targetId="be1e-ac8e-1e2c-3528" type="rule"/>
         <infoLink name="Pistol" id="82d2-8f94-d2a5-cd0b" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
-        <infoLink name="Heavy" id="6ee9-7d12-4497-76a0" hidden="false" targetId="1202-10a8-78e9-4c67" type="rule"/>
-        <infoLink name="Twin-linked" id="d821-0d66-7213-7fd5" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
         <infoLink name="Invulnerable Save (4+)" id="a742-570c-f36b-f872" hidden="false" targetId="5b77-29f8-7b77-75e3" type="profile"/>
-        <infoLink name="Lone Operative" id="3b5f-4157-e023-97af" hidden="false" targetId="a8a0-8fe7-898-e0f3" type="rule"/>
+        <infoLink name="Leader" id="cdbb-aad6-de0e-6c40" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Doctrina Imperatives" id="34c5-97ea-a08b-3f42" hidden="false" targetId="7a21-a958-e47d-5c0d" type="rule"/>
       </infoLinks>
       <profiles>
         <profile name="Calleb Decima Invictus" id="0233-9711-5102-f88a" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
-            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">5</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
           </characteristics>
         </profile>
-        <profile name="Rugged Endurance" id="2100-756a-294b-aee6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Vengeful Blessing" id="2100-756a-294b-aee6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an attack targets this model, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly **^^Adeptus Mechanicus^^** model within 3&quot; of this model that has not been the target of the Omnissiah&apos;s Blessing rule this turn. That model regains up to D3 lost wounds and, if it is a Vehicle model, until the start of your next Command phase, whenever that model makes an attack roll, it can re-roll a wound roll of 1. A model selected by this ability cannot benefit from or be targeted by the Omnissiah&apos;s Blessing rule until the start of your next Command phase.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Walker in Ruin (Aura)" id="3b25-5a02-914f-0baa" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Lord Of Ruin" id="3b25-5a02-914f-0baa" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your movement phase, all models within 6” of this model gain the following until end of turn: This model can move over terrain features that are 4&quot; or less in height as if they were not there.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, select up to two friendly ^^**Adeptus Mechanicus^^** units within 6” of this model. Until the end of the turn, models in those units can move through terrain features as if they were not there.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Wrecking Weaponry" id="889c-4e8f-b65b-efa1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Enginseer" id="3f49-4e69-c783-1499" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Whenever an attack from this model targets an enemy ^^**VEHICLE**^^ unit, add 1 to the wound roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within 3&quot; of one or more friendly ^^**Adeptus Mechanicus Vehicle^^** units, unless it is leading a unit, this model has the Lone Operative ability.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="9230-43e4-977b-af92" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
+■ Corpuscarii Electro-Priests
+■ Fulgurite Electro-Priests
+■ Kataphron Breachers
+■ Kataphron Destroyers
+■ Servitors
+■ Skitarii Rangers
+■ Skitarii Vanguard</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11681,6 +11691,9 @@ You must attach this model to a Kastelan Robots unit, even if one or more other 
             <constraint id="70dc-3c4d-d6fe-5e80" field="selections" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="8680-b1da-31f2-7862" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
+          <infoLinks>
+            <infoLink name="Devastating Wounds" id="bb9f-36b2-13a8-4c23" hidden="false" targetId="be1e-ac8e-1e2c-3528" type="rule"/>
+          </infoLinks>
           <profiles>
             <profile name="Master-crafted mechanicus pistol" id="c04a-7880-9be6-14d8" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
@@ -11695,30 +11708,15 @@ You must attach this model to a Kastelan Robots unit, even if one or more other 
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Twin magnarail lance" id="d4ae-88de-de99-e1a8" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="781a-2d0e-85ae-b770" field="selections" scope="parent" shared="true" type="max" value="1"/>
-            <constraint id="379e-8d7c-93e9-c24c" field="selections" scope="parent" shared="true" type="min" value="1"/>
-          </constraints>
-          <profiles>
-            <profile name="Twin magnarail lance" id="ed47-8e0c-4ec2-159e" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
-              <characteristics>
-                <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
-                <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-                <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-                <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-                <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
-                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Heavy, Twin-Linked</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
         <selectionEntry name="Ruinous axe" id="ef14-873f-7bbe-e4d4" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="acde-e758-784b-0b6e" field="selections" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="c1a9-c576-2bc2-5437" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
+          <infoLinks>
+            <infoLink name="Devastating Wounds" id="699e-c38a-5680-331b" hidden="false" targetId="be1e-ac8e-1e2c-3528" type="rule"/>
+            <infoLink name="Hazardous" id="f463-344a-daee-8633" hidden="false" targetId="8367-374c-f87-c627" type="rule"/>
+          </infoLinks>
           <profiles>
             <profile name="➤ Ruinous axe - Standard" id="31e1-c7e8-eabe-fbc0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
@@ -11728,7 +11726,7 @@ You must attach this model to a Kastelan Robots unit, even if one or more other 
                 <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
                 <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                 <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds</characteristic>
               </characteristics>
             </profile>
             <profile name="➤ Ruinous axe - Supercharge" id="09d6-a9fd-78bb-367c" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
@@ -11739,7 +11737,29 @@ You must attach this model to a Kastelan Robots unit, even if one or more other 
                 <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
                 <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
                 <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Hazardous</characteristic>
+                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds, Hazardous</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Servo arm" id="4a17-63f4-f0b5-93aa" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="f17b-84a5-14a8-f24f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="8476-1d27-281d-3a39" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Extra Attacks" id="238a-8a04-ae59-b5bb" hidden="false" targetId="115b-79dc-f723-d761" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Servo arm" id="7745-1d61-cdf4-5aba" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                <characteristic name="A" typeId="2337-daa1-6682-b110">1</characteristic>
+                <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
+                <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+                <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Extra Attacks</characteristic>
               </characteristics>
             </profile>
           </profiles>
