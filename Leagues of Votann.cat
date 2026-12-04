@@ -10474,7 +10474,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <constraint id="4279-e628-37f6-bdbc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="3"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -10557,7 +10557,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="250">
+        <modifier field="51b2-306e-1021-d207" type="set" value="200">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="baad-dbf7-13f4-425b" shared="true" type="atLeast" value="3"/>
           </conditions>

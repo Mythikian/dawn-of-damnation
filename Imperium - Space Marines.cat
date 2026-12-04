@@ -30796,7 +30796,7 @@ Attacks characteristic of 7.</characteristic>
         <categoryLink name="Faction: Adeptus Astartes" id="6895-b8fa-c3b8-dd23" hidden="false" primary="false" targetId="6e7-40c-58d9-e402"/>
       </categoryLinks>
       <constraints>
-        <constraint id="1852-2e76-ee7b-15aa" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+        <constraint id="1852-2e76-ee7b-15aa" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>

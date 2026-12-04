@@ -2385,13 +2385,13 @@ the Hit roll.</characteristic>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Las-talon" id="a702-461b-9f08-0be9" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Twin Las-talon" id="a702-461b-9f08-0be9" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="ace0-47c0-5ad6-2229" field="selections" scope="parent" shared="true" type="max" value="1"/>
             <constraint id="1cd9-77e6-a3ca-99c5" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Las-talon" id="f29c-2334-ae66-8b6c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="Twin Las-talon" id="f29c-2334-ae66-8b6c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
