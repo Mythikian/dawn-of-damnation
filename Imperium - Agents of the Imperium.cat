@@ -435,6 +435,9 @@
     <categoryEntry name="Obi-wan Sherlock Clousseau" id="80ab-e815-32ce-2152" hidden="false"/>
     <categoryEntry name="The Tinkerer" id="b962-7966-9606-e08b" hidden="false"/>
     <categoryEntry name="Horned Company Chaplain" id="6912-b980-8554-cd21" hidden="false"/>
+    <categoryEntry name="Magistrate" id="17a4-cf8c-f26e-4fb3" hidden="false"/>
+    <categoryEntry name="Planetary Defense Force Commander" id="78a7-da29-ec30-213b" hidden="false"/>
+    <categoryEntry name="Officer" id="75b9-4079-79f9-b6c9" hidden="false"/>
   </categoryEntries>
   <entryLinks>
     <entryLink name="Vindicare Assassin" id="49ea-3a6b-20d2-7901" hidden="false" import="true" targetId="efa3-2cf5-dcfb-b976" type="selectionEntry">
@@ -606,7 +609,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Inquisitor Karamazov [Legends]" id="29d9-6934-367c-d2de" hidden="false" import="true" targetId="4349-390e-e183-f0b" type="selectionEntry">
+    <entryLink name="Inquisitor Karamazov" id="29d9-6934-367c-d2de" hidden="false" import="true" targetId="4349-390e-e183-f0b" type="selectionEntry">
       <modifierGroups>
         <modifierGroup type="and">
           <conditions>
@@ -619,7 +622,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="UR-025 [Legends]" id="7d5f-6213-5a7f-e27b" hidden="false" import="true" targetId="4f74-c65c-3a56-41d6" type="selectionEntry">
+    <entryLink name="UR-025" id="7d5f-6213-5a7f-e27b" hidden="false" import="true" targetId="4f74-c65c-3a56-41d6" type="selectionEntry">
       <modifierGroups>
         <modifierGroup type="and">
           <conditions>
@@ -632,7 +635,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Inquisitor Eisenhorn [Legends]" id="c19c-2ff4-3765-b37f" hidden="false" import="true" targetId="d4d2-5f39-6a24-60ab" type="selectionEntry">
+    <entryLink name="Inquisitor Eisenhorn" id="c19c-2ff4-3765-b37f" hidden="false" import="true" targetId="d4d2-5f39-6a24-60ab" type="selectionEntry">
       <modifierGroups>
         <modifierGroup type="and">
           <conditions>
@@ -671,7 +674,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Inquisitor in Terminator Armour [Legends]" id="9aa0-90d-d98-328e" hidden="false" import="true" targetId="c29e-e398-9588-7f30" type="selectionEntry">
+    <entryLink name="Inquisitor in Terminator Armour" id="9aa0-90d-d98-328e" hidden="false" import="true" targetId="c29e-e398-9588-7f30" type="selectionEntry">
       <modifierGroups>
         <modifierGroup type="and">
           <conditions>
@@ -1136,7 +1139,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Jokaero Weaponsmith [Legends]" id="c609-c26d-1002-540d" hidden="false" import="true" targetId="bd54-3e9f-3f7d-ad5a" type="selectionEntry">
+    <entryLink name="Jokaero Weaponsmith" id="c609-c26d-1002-540d" hidden="false" import="true" targetId="bd54-3e9f-3f7d-ad5a" type="selectionEntry">
       <modifierGroups>
         <modifierGroup type="and">
           <conditions>
@@ -1201,7 +1204,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Inquisitor Ostromandeus [Legends]" id="3084-9a99-bf3a-b663" hidden="false" import="true" targetId="6315-d3e6-aa1c-69e4" type="selectionEntry">
+    <entryLink name="Inquisitor Ostromandeus" id="3084-9a99-bf3a-b663" hidden="false" import="true" targetId="6315-d3e6-aa1c-69e4" type="selectionEntry">
       <modifierGroups>
         <modifierGroup type="and">
           <conditions>
@@ -1263,6 +1266,8 @@
     <entryLink name="Obi-wan Sherlock Clousseau" id="7d68-249e-6668-4d32" hidden="false" import="true" targetId="957b-87e9-23de-1473" type="selectionEntry"/>
     <entryLink name="The Tinkerer" id="da19-9765-336e-c92d" hidden="false" import="true" targetId="afc8-2664-6d04-6cfb" type="selectionEntry"/>
     <entryLink name="Horned Company Chaplain" id="8d47-21d6-8144-09ca" hidden="false" import="true" targetId="2d03-d06d-5930-00a5" type="selectionEntry"/>
+    <entryLink name="Magistrate" id="dade-2657-b69b-4665" hidden="false" import="true" targetId="d01c-b07e-8590-e9cc" type="selectionEntry"/>
+    <entryLink name="Planetary Defense Force Commander" id="05b4-0b96-2827-6514" hidden="false" import="true" targetId="5f63-6597-49dc-12f9" type="selectionEntry"/>
   </entryLinks>
   <profileTypes>
     <profileType name="Archeotech Curiosity" id="f439-34bd-8d5f-0f9c" hidden="false">
@@ -17827,6 +17832,9 @@ For the purposes of determining which models in this unit can embark within a ^^
         <categoryLink name="Requisitioned" id="7a98-2ac4-6ebc-b990" hidden="false" primary="false" targetId="75f4-93ee-b9a0-bb5f"/>
         <categoryLink name="Darktide Internment Squad" id="998f-1408-87cd-d820" hidden="false" primary="false" targetId="55fc-16f0-1aec-e202"/>
       </categoryLinks>
+      <constraints>
+        <constraint id="7365-f36e-31b8-55f2" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -17835,6 +17843,9 @@ For the purposes of determining which models in this unit can embark within a ^^
         <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
         <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
       </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="c70f-b498-d8a5-4919" hidden="false" import="true" targetId="bb9a-14e7-b947-793b" type="selectionEntry"/>
+      </entryLinks>
       <infoLinks>
         <infoLink name="Missions For The Imperium" id="3163-7472-d353-af71" hidden="false" targetId="72db-62bc-5221-db91" type="rule"/>
         <infoLink name="Leader" id="ca81-0424-53d0-5fbc" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
@@ -17883,7 +17894,7 @@ For the purposes of determining which models in this unit can embark within a ^^
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, whenever that unit makes a Charge roll, you can add 1 to the result.</characteristic>
               </characteristics>
             </profile>
-            <profile name="Darktide Ogryn" id="9ef1-e5e3-b3d7-ae9a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+            <profile name="Darktide Ogryn (Darktide Ogryn)" id="9ef1-e5e3-b3d7-ae9a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When embarking in a Transport, this model takes up the same space as 3 models.</characteristic>
               </characteristics>
@@ -18200,6 +18211,16 @@ For the purposes of determining which models in this unit can embark within a ^^
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier field="category" type="set-primary" value="887b-ab87-92a2-20f5">
+          <conditions>
+            <condition childId="b00-cd86-4b4c-97ba" childName="Imperium - Agents of the Imperium" field="selections" includeChildForces="true" includeChildSelections="true" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <profiles>
         <profile name="Inquisitor Rex" id="d81e-37b1-d01d-a11d" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -18309,6 +18330,9 @@ For the purposes of determining which models in this unit can embark within a ^^
         <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
         <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="9360-7313-d412-116a" hidden="false" import="true" targetId="bb9a-14e7-b947-793b" type="selectionEntry"/>
+      </entryLinks>
       <infoLinks>
         <infoLink name="Invulnerable Save (5+)" id="e4d1-77ed-fcad-492e" hidden="false" targetId="3b8a-73e4-1389-b399" type="profile"/>
       </infoLinks>
@@ -19071,7 +19095,7 @@ For the purposes of determining which models in this unit can embark within a ^^
         </profile>
         <profile name="Authority of the Inquisition" id="0f6d-de97-722e-1928" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, it can embark within any Transport that its Bodyguard unit can embark within. </characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, it can embark within any Transport that its Bodyguard unit can embark within.</characteristic>
           </characteristics>
         </profile>
         <profile name="Unlimited Ammo" id="6e47-0820-c77f-0fd3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -19526,6 +19550,520 @@ For the purposes of determining which models in this unit can embark within a ^^
               </profiles>
             </selectionEntry>
           </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Magistrate" id="d01c-b07e-8590-e9cc" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Infantry" id="5d17-0861-cd5a-3bd2" primary="false" targetId="cf47-a0d7-7207-29dc"/>
+        <categoryLink name="Character" id="5b45-7651-90e6-4e32" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
+        <categoryLink name="Grenades" id="9f22-0489-9aba-2dce" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
+        <categoryLink name="Imperium" id="08d0-707b-5a28-23a7" primary="false" targetId="aff3-d6a3-2a95-9dc"/>
+        <categoryLink name="Faction: Agents of the Imperium" id="16ce-db0c-2377-e532" hidden="false" primary="false" targetId="5128-90b-e4a5-dcbd"/>
+        <categoryLink name="Retinue" id="3ca6-fd6a-3df7-8671" hidden="false" primary="false" targetId="cc77-a53-fca8-f48e"/>
+        <categoryLink name="Adeptus Arbites" id="87a5-7183-5bec-15dc" hidden="false" primary="false" targetId="1fe2-9841-c085-291c"/>
+        <categoryLink name="Magistrate" id="96f6-fb57-d01c-e4be" hidden="false" primary="false" targetId="17a4-cf8c-f26e-4fb3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="2217-cc61-4440-2012" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>
+        <constraint id="9a50-9220-c421-c5c7" field="75bb-ded1-c86d-bdf0" includeChildSelections="false" scope="self" shared="true" type="max" value="6"/>
+        <constraint id="9036-e9af-a4b6-8d3b" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="max" value="0"/>
+        <constraint id="56a3-4ce6-cc18-0768" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="3502-f4ce-d281-70e0" hidden="false" import="true" sortIndex="2" targetId="bb9a-14e7-b947-793b" type="selectionEntry"/>
+        <entryLink name="Enhancements" id="e6a7-8e84-c352-37aa" hidden="false" import="true" sortIndex="3" targetId="c3c8-4ca0-ec6e-6686" type="selectionEntryGroup"/>
+        <entryLink name="Crusade" id="63e6-55e7-1b40-95be" hidden="false" import="true" sortIndex="1" targetId="ab49-9567-bfbd-7b0c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Assigned Agents" id="cae9-f870-07a5-d4c7" hidden="false" targetId="58c1-ec7a-74f5-26b9" type="rule"/>
+        <infoLink name="Leader" id="355e-8f6f-4791-b224" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Missions For The Imperium" id="16c4-7e67-138a-ac2c" hidden="false" targetId="72db-62bc-5221-db91" type="rule"/>
+      </infoLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <comment>Crusade modifiers</comment>
+          <modifiers>
+            <modifier field="9036-e9af-a4b6-8d3b" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="56a3-4ce6-cc18-0768" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-ready)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="5"/>
+                    <condition childId="cac3-71d1-ea4b-795d" field="forces" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Blooded)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="5"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="15"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-hardened)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="15"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="30"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Heroic)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="30"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="50"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Legendary)">
+              <conditions>
+                <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="e08b-2448-5606-fefb" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="lessThan" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="set-primary" value="887b-ab87-92a2-20f5">
+          <conditions>
+            <condition childId="b00-cd86-4b4c-97ba" childName="Imperium - Agents of the Imperium" field="selections" includeChildForces="true" includeChildSelections="true" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Magistrate" id="8584-e22e-f087-e98a" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">3</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">4+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="c2eb-5fc1-001e-48fb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: 
+■ Exaction Squad
+■ Subductor Squad
+■ Vigilant Squad</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Obey the Law" id="c334-afa5-10ce-87bd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, that unit re-rolls failed Battleshock tests.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Judge of Dread" id="9a7c-9fb2-78f8-f179" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time after this model has shot, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear" id="090f-1330-c876-8895" hidden="false" sortIndex="4">
+          <selectionEntries>
+            <selectionEntry name="Judged Bolt Pistol" id="925d-7077-860d-6cf3" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6c88-e05d-178f-53a6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="2674-4233-c2d7-d287" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Pistol" id="ec18-b37b-2fb2-ea25" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+                <infoLink name="Precision" id="2401-0589-39f6-89a9" hidden="false" targetId="9143-31ae-e0a6-6007" type="rule"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Judged Bolt Pistol" id="f193-ebf8-e127-0cb1" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol, Precision</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Shock Maul" id="6f04-b280-f3b1-fdfb" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="48d1-ea88-327a-5c36" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="6bdd-b9e5-a398-0b63" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Shock Maul" id="a84d-4b85-f488-32a2" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Planetary Defense Force Commander" id="5f63-6597-49dc-12f9" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Infantry" id="fd2a-276d-3b29-246f" primary="false" targetId="cf47-a0d7-7207-29dc"/>
+        <categoryLink name="Character" id="9c32-cac7-39ca-1472" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
+        <categoryLink name="Grenades" id="b0ac-d656-ca1d-d34e" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
+        <categoryLink name="Imperium" id="63d6-9fae-ba28-f69a" primary="false" targetId="aff3-d6a3-2a95-9dc"/>
+        <categoryLink name="Faction: Agents of the Imperium" id="7d7d-d052-1e6e-5e77" hidden="false" primary="false" targetId="5128-90b-e4a5-dcbd"/>
+        <categoryLink name="Retinue" id="50b7-4cd3-e5d2-d901" hidden="false" primary="false" targetId="cc77-a53-fca8-f48e"/>
+        <categoryLink name="Planetary Defense Force Commander" id="85e8-a77b-650f-2542" hidden="false" primary="false" targetId="78a7-da29-ec30-213b"/>
+        <categoryLink name="Officer" id="e13b-9878-cf94-6ad2" hidden="false" primary="false" targetId="75b9-4079-79f9-b6c9"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="8c42-a55b-5ac0-73a9" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>
+        <constraint id="6e5b-daf3-2a50-3a69" field="75bb-ded1-c86d-bdf0" includeChildSelections="false" scope="self" shared="true" type="max" value="6"/>
+        <constraint id="b569-2c3f-ec22-5912" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="max" value="0"/>
+        <constraint id="87cb-dc5b-7986-aa46" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="4ef9-0fac-5935-ded9" hidden="false" import="true" sortIndex="2" targetId="bb9a-14e7-b947-793b" type="selectionEntry"/>
+        <entryLink name="Enhancements" id="e073-ccad-d42f-5053" hidden="false" import="true" sortIndex="3" targetId="c3c8-4ca0-ec6e-6686" type="selectionEntryGroup"/>
+        <entryLink name="Crusade" id="5122-e9f8-14dc-6901" hidden="false" import="true" sortIndex="1" targetId="ab49-9567-bfbd-7b0c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Assigned Agents" id="eee8-3410-ad10-d2fa" hidden="false" targetId="58c1-ec7a-74f5-26b9" type="rule"/>
+        <infoLink name="Leader" id="6ee7-f0c2-665f-eac2" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Missions For The Imperium" id="5e4b-40af-6f69-3ebe" hidden="false" targetId="72db-62bc-5221-db91" type="rule"/>
+        <infoLink name="Lethal Hits" id="47e3-2b03-4218-8bc6" hidden="false" targetId="d1d1-611e-5191-1095" type="rule"/>
+      </infoLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <comment>Crusade modifiers</comment>
+          <modifiers>
+            <modifier field="b569-2c3f-ec22-5912" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="87cb-dc5b-7986-aa46" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-ready)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="5"/>
+                    <condition childId="cac3-71d1-ea4b-795d" field="forces" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Blooded)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="5"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="15"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-hardened)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="15"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="30"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Heroic)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="30"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="50"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Legendary)">
+              <conditions>
+                <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="e08b-2448-5606-fefb" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="lessThan" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditions>
+            <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="category" type="set-primary" value="887b-ab87-92a2-20f5">
+          <conditions>
+            <condition childId="b00-cd86-4b4c-97ba" childName="Imperium - Agents of the Imperium" field="selections" includeChildForces="true" includeChildSelections="true" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Planetary Defense Force Commander" id="cdf0-c0ab-5616-a6de" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">3</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">4+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="e295-c4a1-f202-93ef" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: 
+■ Imperial Navy Breachers
+■ Planetary Guard
+■ Voidsmen-at-Arms</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Go Go Go!" id="6aa6-8b79-12fc-f0c4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, select two friendly AGENTS OF THE IMPERIUM units within 6&quot; of this model. Until the start of your next command phase, models in that unit gain one of the following abilities.
+
+Battle Preparation: Increase the Movement characteristic of models in that unit by 3&quot;.
+War Tactics: Improve the Ballistic Skill and Weapon Skill characteristics of all weapons equipped by models in that unit to a maximum of a 3+.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="For Our World!" id="407d-fcd6-23e9-1785" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, ranged weapons equipped by models in that unit have the [Lethal Hits] ability.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear" id="5689-efe0-bc59-b169" hidden="false" sortIndex="4">
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Pistol" id="a1b8-c207-778c-8cdf" defaultSelectionEntryId="e1fc-2d7b-5c82-f9f9" hidden="false">
+              <constraints>
+                <constraint id="7aa8-cd12-c292-d620" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="3900-a1e4-c8d1-a7c9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Plasma Pistol" id="f112-f01e-6cab-9e58" hidden="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink name="Pistol" id="f0b1-d9a0-a251-bf64" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+                    <infoLink name="Hazardous" id="0e19-9cf0-d4ba-1e29" hidden="false" targetId="8367-374c-f87-c627" type="rule"/>
+                  </infoLinks>
+                  <profiles>
+                    <profile name="➤ Plasma Pistol - standard" id="39c9-d682-00dd-79ca" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                        <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                        <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+                        <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile name="➤ Plasma Pistol - supercharge" id="2555-178c-cb0e-9d8b" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                        <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                        <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+                        <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Hazardous, Pistol</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Laspistol" id="a326-8c6d-f785-411b" hidden="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink name="Pistol" id="f029-5fa5-b6df-2872" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+                  </infoLinks>
+                  <profiles>
+                    <profile name="Laspistol" id="2df1-3b25-538d-4c1a" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                        <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                        <characteristic name="S" typeId="2229-f494-25db-c5d3">3</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                        <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Bolt Pistol" id="e1fc-2d7b-5c82-f9f9" hidden="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink name="Pistol" id="fc72-9794-6732-8b02" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+                  </infoLinks>
+                  <profiles>
+                    <profile name="Bolt Pistol" id="28c5-a98a-6392-250a" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                        <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                        <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                        <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Primary Weapon" id="5b39-93ce-0f8b-fbe7" defaultSelectionEntryId="eb8f-f19e-b673-d917" hidden="false">
+              <constraints>
+                <constraint id="d53e-0dfd-4ae8-e8d9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="927f-e90f-debb-cca1" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Boltgun &amp; Close Combat Weapon" id="eb8f-f19e-b673-d917" hidden="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink name="Rapid Fire" id="b04b-b0a3-2e98-2c48" hidden="false" targetId="c5c8-8b58-b8b6-7786" type="rule"/>
+                  </infoLinks>
+                  <profiles>
+                    <profile name="Boltgun" id="9ff6-5f10-92b8-265c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                        <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                        <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                        <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 1</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile name="Close Combat Weapon" id="05fe-2187-1548-4315" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                        <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">3</characteristic>
+                        <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
+                        <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Power Fist" id="fb58-4723-8ba0-7b23" hidden="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile name="Power Fist" id="a6d1-450f-657d-1ea7" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                        <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+                        <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                        <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Power Weapon" id="77e8-c684-1518-e7a9" hidden="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile name="Power Weapon" id="50f3-eeab-bb9e-5bec" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                        <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+                        <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                        <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Chainsword" id="f90f-a11c-9bf3-ab4c" hidden="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile name="Chainsword" id="a753-8b51-a1d6-361b" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                      <characteristics>
+                        <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                        <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
+                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">3</characteristic>
+                        <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
+                        <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
