@@ -1106,7 +1106,7 @@
                 </profile>
               </profiles>
               <selectionEntries>
-                <selectionEntry name="Flamestorm Gauntlet" id="7a40-fc56-287a-e97d" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Drakefire Gauntlet" id="7a40-fc56-287a-e97d" collective="true" hidden="false" import="true" type="upgrade">
                   <constraints>
                     <constraint id="3103-d18c-9c9d-e6c4" field="selections" scope="parent" shared="true" type="max" value="1"/>
                     <constraint id="a3a2-8941-cddf-d7f9" field="selections" scope="parent" shared="true" type="min" value="1"/>
@@ -1116,7 +1116,7 @@
                     <infoLink name="Torrent" id="6ad9-2ebb-5916-4d3b" hidden="false" targetId="5edf-d619-23e0-9b56" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Flamestorm Gauntlet" id="db89-7925-edb4-2b34" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Drakefire Gauntlet" id="db89-7925-edb4-2b34" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>

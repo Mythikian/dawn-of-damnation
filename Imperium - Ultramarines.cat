@@ -937,25 +937,27 @@ If your army includes one or more of the Vehicle models listed below, Sergeant C
                     </profile>
                   </profiles>
                 </selectionEntry>
-                <selectionEntry name="Veteran Bolt Pistol" id="1166-ca41-77f8-4cbd" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Veteran Bolt Rifle" id="2e6e-b5cf-b6cb-f9c8" collective="true" hidden="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint id="4275-5d29-b426-a4bd" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="9faa-1b20-02e7-cba9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="2578-7756-4c20-9069" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="a013-5043-0bcd-4a25" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <infoLinks>
-                    <infoLink name="Anti-" id="6a54-157d-d668-3c23" hidden="false" targetId="4111-82e3-9444-e942" type="rule"/>
-                    <infoLink name="Pistol" id="8689-8526-4cc1-3dbb" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+                    <infoLink name="Anti-" id="8c40-5916-9134-dbd3" hidden="false" targetId="4111-82e3-9444-e942" type="rule"/>
+                    <infoLink name="Assault" id="832c-25c2-d221-aeae" hidden="false" targetId="fc8a-8c24-bae9-cc1c" type="rule"/>
+                    <infoLink name="Heavy" id="5cc2-56ce-140e-1541" hidden="false" targetId="1202-10a8-78e9-4c67" type="rule"/>
+                    <infoLink name="Rapid Fire" id="4ee5-07f5-6cf1-c9a1" hidden="false" targetId="c5c8-8b58-b8b6-7786" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Veteran Bolt Pistol" id="7d9e-bac8-7ddb-9b74" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Veteran Bolt Rifle" id="0865-0399-4ec3-4e16" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
-                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
-                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                        <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
                         <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-                        <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Monster 4+, Pistol</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault, Anti-Monster 4+, Heavy, Rapid Fire 1</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>

@@ -2745,7 +2745,7 @@ Veteran Squad units from your army have an Objective Control characteristic of 
               <profiles>
                 <profile name="Phalanx Warder" id="586f-569b-8d5b-c711" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
                   <characteristics>
-                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
                     <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
@@ -2830,7 +2830,7 @@ Veteran Squad units from your army have an Objective Control characteristic of 
               <profiles>
                 <profile name="Phalanx Warder" id="a08c-2227-1296-c4d8" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
                   <characteristics>
-                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
                     <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
@@ -3166,7 +3166,7 @@ Veteran Squad units from your army have an Objective Control characteristic of 
         </profile>
         <profile name="Tactical Bombardment" id="9297-41e5-b5c3-b3c1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model makes an attack with its Siege Mortar, if the target unit is within range of an objective marker, improve the Armour Penetration characteristic of the weapon by 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model makes an attack with its Siege Mortar Cannon, if the target unit is within range of an objective marker, improve the Armour Penetration characteristic of the weapon by 1 until the end of the phase.</characteristic>
           </characteristics>
         </profile>
       </profiles>
