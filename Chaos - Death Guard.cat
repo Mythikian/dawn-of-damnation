@@ -13646,7 +13646,7 @@ While ^^**Typhus^^** is leading this unit, enemy models destroyed as a result of
             <constraint id="a66f-ca23-e39b-153c" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Vector of Contagion" id="42fe-ec29-02d3-b433" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+            <profile name="Seeping Contagions (Vector of Contagion)" id="42fe-ec29-02d3-b433" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, enemy units within Contagion Range of this unit subtract 1 from Leadership tests.</characteristic>
               </characteristics>
@@ -13731,7 +13731,7 @@ While ^^**Typhus^^** is leading this unit, enemy models destroyed as a result of
             <constraint id="c88c-3ec0-4aa6-5848" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Vector of Decay" id="b01e-04c8-d85a-6fec" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+            <profile name="Slaying Arsenal (Vector of Decay)" id="b01e-04c8-d85a-6fec" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, each time a model in this unit makes a melee attack, an unmodified Wound roll of 6 improves the Armour Penetration characteristic of that attack by 1.</characteristic>
               </characteristics>
@@ -13817,7 +13817,7 @@ While ^^**Typhus^^** is leading this unit, enemy models destroyed as a result of
             <constraint id="309f-e499-b294-43d3" field="selections" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Vector of Putrescence" id="7f2d-aadf-6003-1b9f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+            <profile name="Putrid Regeneration (Vector of Putrescence)" id="7f2d-aadf-6003-1b9f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Command phase, if this unit is leading a unit and is within range of an objective marker you control, return one destroyed Bodyguard model to that Attached Unit.</characteristic>
               </characteristics>

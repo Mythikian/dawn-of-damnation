@@ -26434,12 +26434,12 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Indynabula Array" id="8104-85e1-7566-4d23" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly HERETIC ASTARTES VEHICLE model within 3&quot; of this model. That VEHICLE model regains up to D3 lost wounds and, until the start of your next Command phase, each time that VEHICLE makes an attack, it gains [DEVASTATING WOUNDS]. A unit targeted by this ability cannot benefit from the Master of Mechanisms ability this turn.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly HERETIC ASTARTES VEHICLE model within 3&quot; of this model that has not been targeted by the Master of Mechanisms ability this turn. That VEHICLE model regains up to D3 lost wounds and, until the start of your next Command phase, each time that VEHICLE makes an attack, it gains [DEVASTATING WOUNDS]. A unit targeted by this ability cannot benefit from the Master of Mechanisms ability this turn.</characteristic>
           </characteristics>
         </profile>
         <profile name="Master of the Forge Reborn" id="89c3-d3de-b85e-b066" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this model and any unit it is attached to is selected to shoot or fight, you may activate the Indynabula Array’s overload: Until the end of the phase when this model and any unit it is attached to make an attack, add 1 to the hit roll and add 1 to the wound roll against VEHICLE or MONSTER units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this model and any unit it is attached to is selected to shoot or fight, you can choose to have this model and its unit add 1 to any Hit rolls and Wound rolls made against enemy MONSTER or VEHICLE units until the end of the phase.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -27202,7 +27202,7 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Transmutative Reflexes" id="1ed3-7199-a7c1-18c9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of the Fight phase, if this model destroyed one or more enemy models this phase, it can make a Normal move of up to D6&quot;. This move cannot end within Engagement Range of any enemy units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of each Fights phase, if this model destroyed one or more enemy models this phase, it can make a Normal move of up to D6&quot; regardless if it is currently in Engagement Range. This move cannot end within Engagement Range of any enemy units.</characteristic>
           </characteristics>
         </profile>
         <profile name="Wraithskin Shapeshifter" id="bd52-e475-5f4a-c5cd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -27222,7 +27222,7 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Fear Given Form" id="3518-8179-414d-f229" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fight phase, select one enemy unit within Engagement Range of this model. That unit must take a Leadership test. If that test is failed, until the end of the phase, that unit cannot use Stratagems, and each time this model makes a melee attack against that unit, improve the Armour Penetration characteristic of that attack by 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each Fights phase, select one enemy unit within Engagement Range of this model. That unit must take a Leadership test. If that test is failed, until the end of the phase, that unit cannot use Stratagems, and each time this model makes a melee attack against that unit, improve the Armour Penetration characteristic of that attack by 1.</characteristic>
           </characteristics>
         </profile>
         <profile name="Lone Agent" id="47f2-61c9-0f4f-e317" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -27344,12 +27344,12 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Prophet of the Eighth Legion (Psychic)" id="3153-e82e-8f9f-3a52" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Movement phase, select one enemy unit within 18” of and visible to this model. Until the start of your next command phase, each time a friendly Heretic Astartes model makes an attack that targets that enemy unit, add 1 to the Wound roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Movement phase, select one enemy unit within 18” of and visible to this model. Until the start of your next command phase, each time a friendly HERETIC ASTARTES model makes an attack that targets that enemy unit, add 1 to the Wound roll.</characteristic>
           </characteristics>
         </profile>
         <profile name="Night Terrors (Psychic)" id="ab18-68b5-e430-5fca" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is attached to a unit, once per turn, when this unit makes a Dark Pact, select one enemy unit within 12” and visible to this model. That unit must take a Battle-shock test or take D3 mortal wounds.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit a unit, once per turn, when that unit makes a Dark Pact, select one enemy unit within 12” and visible to this model. That unit must take a Battle-shock test. A unit that fails this test takes D3 mortal wounds.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -27840,12 +27840,13 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Warp-Forged Bulwark (Aura, Psychic)" id="3899-08c0-556b-11b4" hidden="false" typeId="69b3-8c35-1614-9925" typeName="Lord of Iron">
           <characteristics>
-            <characteristic name="Ability" typeId="202a-4f94-2fd2-1435">Friendly Non-MONSTER and Non-VEHICLE HERETIC ASTARTES units within 6&quot; of this model have a 5+ Invulnerable save.</characteristic>
+            <characteristic name="Ability" typeId="202a-4f94-2fd2-1435">Friendly Non-MONSTER and Non-VEHICLE HERETIC ASTARTES units within 6&quot; of this model have a [5+ Invulnerable Save].</characteristic>
           </characteristics>
         </profile>
         <profile name="Predictive Barrage (Psychic)" id="5dcc-2380-ff85-e29f" hidden="false" typeId="69b3-8c35-1614-9925" typeName="Lord of Iron">
           <characteristics>
-            <characteristic name="Ability" typeId="202a-4f94-2fd2-1435">Select one enemy unit within 24&quot;. Until the end of the turn, friendly HERETIC ASTARTES units re-roll Hit rolls of 1 against that unit.</characteristic>
+            <characteristic name="Ability" typeId="202a-4f94-2fd2-1435">Select one enemy unit within 24&quot; of and visible to this model. Until the end of the turn, whenever a friendly HERETIC ASTARTES model makes an attack against that unit, that that attack can re-roll a Hit roll of 1.
+</characteristic>
           </characteristics>
         </profile>
         <profile name="Geometric Shielding (Psychic)" id="bce1-1f10-dab6-7ffd" hidden="false" typeId="69b3-8c35-1614-9925" typeName="Lord of Iron">
@@ -29359,7 +29360,7 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Bitter Vengeance" id="cbdb-b221-0d2b-9c27" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit,during the fights phase, each time an enemy unit has fought this unit and caused it to lose one or more wounds, roll a D6. On a 2-4 that enemy unit takes D3 mortal wounds; on a 5+ that enemy unit takes 3 mortal wounds. A unit can only be the target of this ability once per phase</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, during each fights phase, each time an enemy unit has fought this unit and caused it to lose one or more wounds, roll a D6. On a 2-4 that enemy unit takes D3 mortal wounds; on a 5+ that enemy unit takes 3 mortal wounds. A unit can only be the target of this ability once per phase</characteristic>
           </characteristics>
         </profile>
         <profile name="Half-Breed" id="0036-a195-4ba1-3951" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -29508,12 +29509,12 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Iron Within, Iron Without" id="1bbd-1c69-bdd0-ca4f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is attached to a unit, each time this unit makes a ranged attack, improve the Armour Penetration characteristic of that attack by 1 if the target is within 12&quot;.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is attached to a unit, each time a model in that unit makes a ranged attack, improve the Armour Penetration characteristic of that weapon by 1 if the target is within 12&quot;.</characteristic>
           </characteristics>
         </profile>
         <profile name="Cortex Designator" id="e5ca-5d81-5138-0056" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, select one enemy unit within 18&quot; and visible to this model. Until the end of the phase, each time a friendly Vehicle unit makes an attack that targets that enemy unit, improve the Ballistic Skill of that attack by 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, select one enemy unit within 18&quot; of and visible to this model. Until the end of the phase, each time a friendly HERESTIC ASTARTES VEHICLE unit makes an attack that targets that enemy unit, add 1 to the Ballistic Skill characteristic of that weapon.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -29795,12 +29796,12 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="The Harrowmaster" id="7a63-4e1b-ddf8-24b3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When Declaring battle formations, select one friendly HERETIC ASTARTES INFANTRY unit to gain either the Scouts 6&quot; or Infiltrators rule.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When Declaring battle formations, select one friendly HERETIC ASTARTES INFANTRY unit to gain either the [Scouts 6&quot;] or [Infiltrators] rule.</characteristic>
           </characteristics>
         </profile>
         <profile name="Hydra Dominatus" id="a07e-2757-3037-93a4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, models in that unit have the Stealth and Infiltrators abilities.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, models in that unit have the [Stealth] and [Infiltrators] abilities.</characteristic>
           </characteristics>
         </profile>
         <profile name="Three Steps Ahead" id="2f3b-b097-b7ae-00be" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

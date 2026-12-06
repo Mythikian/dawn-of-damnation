@@ -23539,6 +23539,7 @@ While this unit is joined to a unit, it can embark within any **^^Transport^^** 
             <condition childId="3bdf-a114-5035-c6ac" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
           </conditions>
         </modifier>
+        <modifier field="hidden" type="set" value="true"/>
       </modifiers>
       <profiles>
         <profile name="Arkurian Stormhammer" id="54a8-f038-2b05-c02c" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">

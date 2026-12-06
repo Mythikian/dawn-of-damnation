@@ -11851,7 +11851,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear" id="3897-0a64-fdd3-5b60" hidden="false" sortIndex="2">
           <selectionEntries>
-            <selectionEntry name="Castigator Cannon" id="4875-fc9e-2a44-ca17" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Twin Hell-Scourge Castigator Cannon" id="4875-fc9e-2a44-ca17" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="f0a1-2fe4-c569-16ad" field="selections" scope="parent" shared="true" type="max" value="1"/>
                 <constraint id="f78a-dbdf-6c43-5b72" field="selections" scope="parent" shared="true" type="min" value="1"/>
@@ -11861,7 +11861,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
                 <infoLink name="Twin-linked" id="b0cd-5a74-38da-d98d" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
               </infoLinks>
               <profiles>
-                <profile name="Castigator Cannon" id="dbef-6720-c354-710d" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                <profile name="Twin Hell-Scourge Castigator Cannon" id="dbef-6720-c354-710d" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                   <characteristics>
                     <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
                     <characteristic name="A" typeId="3bb-c35f-f54-fb08">10</characteristic>

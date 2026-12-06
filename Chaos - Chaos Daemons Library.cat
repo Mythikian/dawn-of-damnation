@@ -14300,7 +14300,7 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
         <infoLink name="Damaged: 1-7 wounds remaining" id="c00f-f49d-e972-940" hidden="false" targetId="3a30-3e69-8e3e-f3f9" type="profile"/>
         <infoLink name="Deadly Demise" id="3b85-4df5-1299-6bcb" hidden="false" targetId="b68a-5ded-65ac-98c" type="rule">
           <modifiers>
-            <modifier field="name" type="append" value="D6"/>
+            <modifier field="name" type="append" value="D6+2"/>
           </modifiers>
         </infoLink>
         <infoLink name="Deep Strike" id="386a-6562-c95d-16c7" hidden="false" targetId="7cb5-dd6b-dd87-ad3b" type="rule"/>
@@ -14340,9 +14340,9 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">7&quot;</characteristic>
             <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">12</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">5+</characteristic>
-            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">22</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">24</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">6</characteristic>
           </characteristics>
         </profile>
         <profile name="Invulnerable Save" id="8a5-b6ec-610-fff3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

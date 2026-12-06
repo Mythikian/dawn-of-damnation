@@ -11659,7 +11659,7 @@ You must attach this model to a Kastelan Robots unit, even if one or more other 
         </profile>
         <profile name="Vengeful Blessing" id="2100-756a-294b-aee6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly **^^Adeptus Mechanicus^^** model within 3&quot; of this model that has not been the target of the Omnissiah&apos;s Blessing rule this turn. That model regains up to D3 lost wounds and, if it is a Vehicle model, until the start of your next Command phase, whenever that model makes an attack roll, it can re-roll a wound roll of 1. A model selected by this ability cannot benefit from or be targeted by the Omnissiah&apos;s Blessing rule until the start of your next Command phase.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly **^^Adeptus Mechanicus^^** model within 3&quot; of this model that has not been the target of the Omnissiah&apos;s Blessing rule this turn. That model regains up to D3 lost wounds and, if it is a Vehicle model, until the start of your next Command phase, whenever that model makes an attack roll, it can re-roll a Wound roll of 1. A model selected by this ability cannot benefit from or be targeted by the Omnissiah&apos;s Blessing rule until the start of your next Command phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="Lord Of Ruin" id="3b25-5a02-914f-0baa" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
