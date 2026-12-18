@@ -767,7 +767,7 @@ If your army includes one or more of the Vehicle models listed below, Sergeant C
       <profiles>
         <profile name="Beastslayers" id="fdcb-433f-b79f-1ec1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Weapons equipped by models in this unit have the Devastating Wounds ability against Beasts, Monster, and Swarm units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Weapons equipped by models in this unit have the Devastating Wounds ability against BEASTS, MONSTER, and SWARM units.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -861,7 +861,7 @@ If your army includes one or more of the Vehicle models listed below, Sergeant C
                         <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
                         <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
                         <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Tyranids 4+</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Monster 4+</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>

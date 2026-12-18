@@ -11866,6 +11866,11 @@ by 1.</characteristic>
 ■ [LANCE]</characteristic>
           </characteristics>
         </profile>
+        <profile name="Attached Unit" id="214a-36be-c51f-9708" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a CHARACTER unit from your army with the Leader ability can be attached to an ASSAULT INTERCESSOR SQUAD, it can also be attached to this unit.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <selectionEntryGroups>
         <selectionEntryGroup name="Assault Marines" id="69fc-472b-e77b-fab8" defaultSelectionEntryId="da46-4e78-bf9a-6eac" hidden="false" sortIndex="2">
@@ -12274,6 +12279,11 @@ by 1.</characteristic>
         <profile name="Hammer of Wrath" id="6cd4-7f02-68da-a69a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Attached Unit" id="71b0-ede8-e663-e221" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a CHARACTER unit from your army with the Leader ability can be attached to ASSAULT INTERCESSORS WITH JUMP PACKS, it can also be attached to this unit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -30095,7 +30105,7 @@ Attacks characteristic of 7.</characteristic>
         <constraint id="d432-9e08-8900-9ac6" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -30179,7 +30189,7 @@ Attacks characteristic of 7.</characteristic>
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="190">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition id="ac3c-54d5-54aa-3813" childId="1f5c-b6f7-c6a7-aaa4" field="selections" includeChildSelections="true" scope="575d-c70c-4ed2-4a13" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -30188,7 +30198,7 @@ Attacks characteristic of 7.</characteristic>
       <profiles>
         <profile name="Attached Unit" id="54e4-4a99-13c4-e00c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a unit from your army with the Leader ability can be attached to a DESOLATION SQUAD, it can be attached to this unit instead.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a CHARACTER unit from your army with the Leader ability can be attached to an ASSAULT INTERCESSOR SQUAD, it can also be attached to this unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Extreme Measures" id="b209-aa29-c273-6706" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
