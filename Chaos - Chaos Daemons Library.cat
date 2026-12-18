@@ -14401,7 +14401,7 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
                 <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
                 <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
                 <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-                <characteristic name="D" typeId="3254-9fe6-d824-513e">D6</characteristic>
+                <characteristic name="D" typeId="3254-9fe6-d824-513e">D6+1</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
               </characteristics>
             </profile>
@@ -18782,7 +18782,7 @@ _Designer’s Note: While this unit contains one or more ^^Exalted Pink Horrors^
                 <characteristic name="SV" typeId="450-a17e-9d5e-29da">7+</characteristic>
                 <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
                 <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
-                <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
+                <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
               </characteristics>
               <modifiers>
                 <modifier field="58d2-b879-49c7-43bc" type="set" value="6+">
@@ -18984,7 +18984,7 @@ _Designer’s Note: While this unit contains one or more ^^Exalted Pink Horrors^
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">7+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
           </characteristics>
           <modifiers>
             <modifier field="58d2-b879-49c7-43bc" type="set" value="6+">
@@ -19225,7 +19225,7 @@ _Designer’s Note: While this unit contains one or more ^^Exalted Pink Horrors^
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">7+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
           </characteristics>
           <modifiers>
             <modifier field="58d2-b879-49c7-43bc" type="set" value="6+">
@@ -19438,7 +19438,7 @@ _Designer’s Note: While this unit contains one or more ^^Exalted Pink Horrors^
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">7+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
           </characteristics>
           <modifiers>
             <modifier field="58d2-b879-49c7-43bc" type="set" value="6+">
