@@ -12587,6 +12587,7 @@ as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP.</characteristi
         <categoryLink name="Imperium" id="c9ed-7400-6fb3-e6d5" hidden="false" primary="false" targetId="aff3-d6a3-2a95-9dc"/>
         <categoryLink name="Faction: Adeptus Mechanicus" id="7846-9860-12f3-9757" hidden="false" primary="false" targetId="5418-f86b-6e76-c5a"/>
         <categoryLink name="Scyllax Guardian-Automata Maniple" id="a63d-ccc6-082e-e33d" hidden="false" primary="false" targetId="9d0d-2f0f-372b-de04"/>
+        <categoryLink name="Cult Mechanicus" id="555b-8d31-8b33-039a" hidden="false" primary="false" targetId="6d46-7883-e5d1-45ee"/>
       </categoryLinks>
       <constraints>
         <constraint id="59ef-ae27-2d98-1b9e" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>

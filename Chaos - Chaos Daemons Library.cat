@@ -16271,7 +16271,7 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
         </profile>
         <profile name="Warpflame Convergence (Aura)" id="29e8-269b-0ad1-c9ba" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6&quot; of this FORTIFICATION, add 1 to Wound rolls for that unit’s ranged attacks and each time that unit makes a ranged attack, improve the Armour Penetration characteristic of that attack by 1 on a Critical Hit.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6&quot; of this FORTIFICATION, add 1 to Wound rolls for that unit’s ranged attacks and each time that unit makes a ranged attack, improve the Armour Penetration characteristic of that attack by 1 on a Critical Wound.</characteristic>
           </characteristics>
         </profile>
         <profile name="Cover" id="8918-7fd9-35fb-3c71" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
