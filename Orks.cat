@@ -22636,17 +22636,17 @@ Designer’s Note: Place a Squig Mine token next to the model, removing it once 
         </profile>
         <profile name="Supreme Kunnin’" id="af02-6249-ee0f-a369" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your opponent’s movement phase, when an enemy unit ends a move within 8” of this unit, if this unit is unengaged, this unit can make a normal move of D6”. If the WAAAGH! Is active for your army, it makes a normal move of 5” instead. You can only use this ability once per phase, per army.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your opponent’s movement phase, when an enemy unit ends a move within 8” of this unit, if this unit is unengaged, this unit can make a normal move of D6”. If the WAAAGH! Is active for your army, it makes a normal move of 5” instead. You can only use this ability once per phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="Intimidating Motivation" id="154c-bda9-6617-8264" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your movement phase, at the start or end of this unit’s move, you can select one friendly ORKS unit within 6” of this mode. That Unit is no longer battle-shocked. You can only use this ability once per battle round, per army.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per turn, in your movement phase, at the start or end of this unit’s move, you can select one friendly ORKS unit within 6” of this mode. That Unit is no longer battle-shocked.</characteristic>
           </characteristics>
         </profile>
         <profile name="Nazdreg’s Know-wotz" id="05ac-5f50-4d43-f613" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is attached to a unit, this unit has [DEEP STRIKE] and this unit’s ranged attacks have [IGNORES COVER].</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, models in that unit have the [DEEP STRIKE] ability and ranged weapons equipped by models in that unit have [IGNORES COVER].</characteristic>
           </characteristics>
         </profile>
       </profiles>
