@@ -7655,7 +7655,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
         <profile name="Ancestral Imperative" id="b080-e5ad-0d78-abfd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, each time a model in that unit makes an attack roll, they can re-roll a hit roll of 1 and ignore any modifiers to hit of their choice.Additionally, melee weapons equipped by models in that unit have the [LETHAL HITS] ability.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, each time a model in that unit makes an attack roll, they can re-roll a hit roll of 1 and ignore any modifiers to hit of their choice. Additionally, melee weapons equipped by models in that unit have the [LETHAL HITS] ability.</characteristic>
           </characteristics>
         </profile>
         <profile name="Supreme Kin-Warlord" id="1c04-487b-c617-e2f6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -7969,7 +7969,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
         <profile name="Road-Lord of the Kindred" id="d7a8-ab93-47a4-31e6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle, select Melee or Ranged, while this model is leading a unit, weapons equipped by models in that unit that match this selection have the [SUSTAINED HITS 1] ability.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -8595,7 +8595,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <constraint id="02b1-9bf0-5565-b287" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="3"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -8677,14 +8677,14 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="300">
+        <modifier field="51b2-306e-1021-d207" type="set" value="320">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="a5d7-2dd1-a3bd-c7bf" shared="true" type="atLeast" value="4"/>
           </conditions>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Vartijan Exo-Drillers" id="704a-b5a3-7e75-2fca" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+        <profile name="Vartijan Exo-Driller" id="704a-b5a3-7e75-2fca" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
             <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">7</characteristic>
@@ -8696,12 +8696,12 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
         <profile name="Seismic Surveyors" id="18c8-13ab-91f1-51f8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, select up to one objective marker within 12&quot; of this unit. Until the end of the phase, attacks made by this unit against enemy units within range of that objective marker add 1 to the wound roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a model in this unit makes a ranged attack, re-roll a Wound roll of 1. If the attack targets a unit within range of an objective marker you do not control, you can re-roll the Wound roll instead.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Unit Transport" id="713a-c754-8174-ba71" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Hulking Exo-suits" id="713a-c754-8174-ba71" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can only embark in a transport if an ^^**Ironkin Steeljacks**^^ model can embark in it, when it does it takes up the space of 3 models.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the purposes of Embarking within Transports, each Vartijan Exo-Driller can only embark in a transport if an ^^**Ironkin Steeljacks**^^ model can embark in it, when it does it takes up the space of 3 models.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9440,7 +9440,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
         <profile name="Strategic Lighting" id="cae6-7284-bc9d-e53e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, you can select one enemy unit within 12&quot; and visible to this model. Until the end of the phase, that unit cannot have the Benefit of Cover.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, you can select one enemy unit within 24&quot; and visible to this model. Until the end of the phase, that unit cannot have the Benefit of Cover.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="bb8c-dbb4-d711-13c5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -10128,7 +10128,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <constraint id="ee1b-5f13-9c19-30fa" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -10210,7 +10210,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="200">
+        <modifier field="51b2-306e-1021-d207" type="set" value="220">
           <conditions>
             <condition childId="model" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="7fb7-a647-51bf-c36d" shared="true" type="greaterThan" value="3"/>
           </conditions>
@@ -10253,7 +10253,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                   <characteristics>
                     <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                     <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
                     <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
                     <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                     <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
@@ -10369,7 +10369,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                       <characteristics>
                         <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                         <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
+                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
                         <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
                         <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                         <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
@@ -10419,7 +10419,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                         <profile name="Ion lance" id="9111-834b-ce96-8e95" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
                           <characteristics>
                             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-                            <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
+                            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
                             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
                             <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
                             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
@@ -10440,6 +10440,61 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                       </infoLinks>
                       <profiles>
                         <profile name="Twin heavy bolt revolvers" id="1700-669a-e728-e18a" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                          <characteristics>
+                            <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
+                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
+                            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
+                            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+                            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol, Twin-linked</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntry>
+                <selectionEntry name="Hernkyn Biker w/ atomizer blade" id="d728-6dbf-33dd-951b" collective="false" hidden="false" import="true" type="model">
+                  <constraints>
+                    <constraint id="6f4d-14fb-3a31-2876" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                  </costs>
+                  <selectionEntries>
+                    <selectionEntry name="Atomizer blade" id="abd4-d22b-93a0-a2c0" collective="true" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="a10f-f0d4-4a50-3d45" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="8fba-5844-eb90-3b4b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Lethal Hits" id="0666-4abe-1a31-902e" hidden="false" targetId="d1d1-611e-5191-1095" type="rule"/>
+                      </infoLinks>
+                      <profiles>
+                        <profile name="Atomizer blade" id="aedd-89b5-8a24-0790" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                          <characteristics>
+                            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
+                            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+                            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                    </selectionEntry>
+                    <selectionEntry name="Twin heavy bolt revolvers" id="212e-c0d9-031e-fbd9" collective="true" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="bfc3-d4b6-468f-7448" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="3c50-a135-7653-af2c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Twin-linked" id="9fc5-e708-d9dd-35b6" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
+                        <infoLink name="Pistol" id="de82-d2b3-b23f-a0eb" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+                      </infoLinks>
+                      <profiles>
+                        <profile name="Twin heavy bolt revolvers" id="ce9a-40c6-6845-8160" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                           <characteristics>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
                             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
@@ -11625,7 +11680,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Goliath Mega-Cannon" id="67be-9db3-c175-c796" hidden="false" import="true" type="unit">
+    <selectionEntry name="Goliath Mega-Cannon" id="67be-9db3-c175-c796" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="1145-46e5-6f37-00e8" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Faction: Leagues of Votann" id="00ce-078d-0aea-3312" hidden="false" primary="false" targetId="8474-765-16a9-f00d"/>
@@ -11843,7 +11898,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Iron Eagle Gyrocopter" id="293a-ef96-56e5-3bfd" hidden="false" import="true" type="unit">
+    <selectionEntry name="Iron Eagle Gyrocopter" id="293a-ef96-56e5-3bfd" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="84bf-0d35-1fb3-b71d" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Fly" id="206a-5881-1a7b-450d" hidden="false" primary="false" targetId="c619-2086-bbcf-69c9"/>
@@ -12158,6 +12213,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
             <modifier field="name" type="append" value="D6+2"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Firebase Control (Aura)" id="e6ee-2cef-32e6-6155" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Land Train" id="b890-0965-0c59-66db" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12366,6 +12422,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
             <modifier field="name" type="append" value="D6+2"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Firebase Control (Aura)" id="6105-674f-2550-56b0" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Leviathan Super-Heavy Assault Transport" id="c8e4-c952-4a16-7d32" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12552,6 +12609,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
           </modifiers>
         </infoLink>
         <infoLink name="Hover" id="017f-62f4-e86a-3f27" hidden="false" targetId="eec5-5f54-9c03-c305" type="rule"/>
+        <infoLink name="Firebase Control (Aura)" id="5b28-0e1e-8beb-5d03" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Overlord Armoured Airship" id="0582-4b30-72dd-43ed" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12782,7 +12840,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
         <profile name="Measured Expenditure" id="1672-26f9-b643-da4a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this unit is selected to fight, you may spend 1 Yield Point. If you do, improve the Armor Penetration characteristic of melee attacks made by models in this unit by 1 until the end of the phase.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, once per battle, when that unit is selected to fight, you may spend 1 Yield Point. If you do, improve the Armour Penetration characteristic of weapons equipped by models in that unit by 1 until the end of the phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="11d2-614c-e873-4b65" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -12792,7 +12850,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
         <profile name="Stim-Fueled Discipline" id="6027-07e7-4397-d7e3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, that unit re-rolls hit rolls of 1 and advance rolls of 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, that unit re-rolls Advance rolls of 1, and whenever a model in that unit makes an Attack roll, they can re-roll a Hit roll of 1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -13186,7 +13244,7 @@ Reinforced Plating: Improve the Save characteristic of that unit by 1 (to a maxi
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Skalvian Explorator" id="d354-8f74-2ebd-8360" hidden="false" import="true" type="unit">
+    <selectionEntry name="Skalvian Explorator" id="d354-8f74-2ebd-8360" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="499f-9d19-cf1c-5038" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Faction: Leagues of Votann" id="b446-9ea1-c05f-c894" hidden="false" primary="false" targetId="8474-765-16a9-f00d"/>
@@ -13223,6 +13281,7 @@ Reinforced Plating: Improve the Save characteristic of that unit by 1 (to a maxi
             <modifier field="name" type="append" value="D6"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Firebase Control (Aura)" id="3ba5-4754-5cd7-67ed" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
       </infoLinks>
       <modifierGroups>
         <modifierGroup type="and">
@@ -13304,7 +13363,7 @@ Reinforced Plating: Improve the Save characteristic of that unit by 1 (to a maxi
         </profile>
         <profile name="Skalvian Explorator" id="4c85-54bf-690e-dbc7" hidden="false" typeId="74f8-5443-9d6d-1f1e" typeName="Transport">
           <characteristics>
-            <characteristic name="Capacity" typeId="30f2-be70-861d-1b84">This model has a transport capacity of 14 ^^**Leagues of Votann Infantry**^^ models. Each **^^Exoarmour, Exoframe**^^ or **^^Ironkin Steeljacks**^^ model takes up the space of 2 models. It cannot transport ^**Artillery**^^ models.</characteristic>
+            <characteristic name="Capacity" typeId="30f2-be70-861d-1b84">This model has a transport capacity of 14 ^^**Leagues of Votann Infantry**^^ models. Each **^^Exoarmour, Exoframe**^^ or **^^Ironkin Steeljacks**^^ model takes up the space of 2 models. It cannot transport ^^**Artillery**^^ models.</characteristic>
           </characteristics>
         </profile>
       </profiles>

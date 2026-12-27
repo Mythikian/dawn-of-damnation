@@ -254,7 +254,6 @@
     <entryLink name="Gue&apos;ron&apos;sha" id="f898-00d2-0002-77d4" hidden="false" import="true" targetId="8913-bb1d-c252-40f4" type="selectionEntry"/>
     <entryLink name="Nagi" id="1d7f-7a4c-cc58-b518" hidden="false" import="true" targetId="c53f-0502-3f14-e89d" type="selectionEntry"/>
     <entryLink name="Hrenian Sniper Team" id="a2ff-e5f8-f029-ead5" hidden="false" import="true" targetId="9875-2b9f-6595-bba0" type="selectionEntry"/>
-    <entryLink name="Hrenian Sniper Team" id="083a-c81e-d2bc-24ca" hidden="false" import="true" targetId="9875-2b9f-6595-bba0" type="selectionEntry"/>
     <entryLink name="Gue&apos;vesa Auxiliary Team" id="1d38-083d-8d89-ac32" hidden="false" import="true" targetId="6bfc-9b2f-68e2-40c5" type="selectionEntry"/>
   </entryLinks>
   <profileTypes>
@@ -17335,12 +17334,12 @@ Reactive Defense Matrix: Models in that unit have an Invulnerable Save 5+. If th
 
 Controlled Focus: Improve this model’s Ballistic Skill characteristic by 1 on all ranged weapons.
 
-Feral Surge: Improve this model’s bonding knife attacks characteristic by 1 and the weapon gains [SUSTAINED HITS 1].</characteristic>
+Feral Surge: Improve this model’s Bonding Knife attacks characteristic by 2 and the weapon gains [SUSTAINED HITS 1].</characteristic>
           </characteristics>
         </profile>
         <profile name="Trial by Fire" id="89c1-bce4-8087-3c2d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model makes a ranged attack that targets a unit that is Below Half-strength, re-roll the Hit roll. If that enemy unit is also Battle-shocked, improve the Armour Penetration characteristic of that attack by 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model makes a ranged attack that targets a unit that is Below Half-strength, re-roll the Hit roll. If that enemy unit is Battle-shocked, improve the Armour Penetration characteristic of that attack by 1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -18576,7 +18575,7 @@ You can attach this model to a unit, even if one Ethereal model has already been
           <selectionEntries>
             <selectionEntry name="Hrenian Sniper" id="d5e7-b77d-e0ee-8d8c" hidden="false" import="true" type="model">
               <constraints>
-                <constraint id="872c-943e-1093-8199" field="selections" scope="parent" shared="true" type="min" value="9"/>
+                <constraint id="872c-943e-1093-8199" field="selections" scope="parent" shared="true" type="min" value="4"/>
                 <constraint id="3f52-b3e5-76fc-1ba6" field="selections" scope="parent" shared="true" type="max" value="9"/>
               </constraints>
               <selectionEntries>
