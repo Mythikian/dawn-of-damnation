@@ -15503,12 +15503,12 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
         </profile>
         <profile name="Books of Profane Secrets" id="3983-f7ec-0bfe-4093" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the game, select one LEGIONES DAEMONICA INFANTRY unit in Strategic Reserves as &quot;Towerbound&quot;, when a &quot;Towerbound&quot; unit deploys using Deep Strike, it can deploy within 18&quot; of a Gaunt Summoner on Disc of Tzeentch and 6&quot; away from enemy</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle, select one friendly LEGIONES DAEMONICA INFANTRY unit in Strategic Reserves. That unit is Towerbound. When a Towerbound unit deploys using its Deep Strike ability, it can deploy within 18&quot; of a Gaunt Summoner on Disc of Tzeentch and 6&quot; away from all enemy models.</characteristic>
           </characteristics>
         </profile>
         <profile name="Warp-Miasma (Psychic)" id="eeb0-3bbc-9734-f838" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, improve the Armour Penetration characteristic of psychic weapons equipped by models in that unit by 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, improve the Armour Penetration characteristic of Psychic weapons equipped by models in that unit by 1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -16785,7 +16785,7 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
         </profile>
         <profile name="Horrific Anchor" id="9b0a-1be6-fec5-aced" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Enemy units within Engagement Range of this model cannot Fall Back unless they first pass a Leadership test at -1. If the test is failed, that unit must Remain Stationary and suffers D3 mortal wounds.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit within Engagement Range of one or more units from your army with this ability is selected to Fall Back, that unit must pass a Leadership test with a -1 penalty. If the test is failed, that unit suffers D3 mortal wounds and must Remain Stationary instead.</characteristic>
           </characteristics>
         </profile>
       </profiles>

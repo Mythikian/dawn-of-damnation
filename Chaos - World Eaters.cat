@@ -11065,7 +11065,7 @@ When ^^**Blood Legions^^** models in your army make a Normal, Advance, Fall Back
       <profiles>
         <profile name="Blood Gods Will" id="eb6d-b0d3-d96f-43a9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this model’s unit declares a charge in the same turn it was set up on the battlefield using the Deep Strike ability, add 2 to the Charge roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this unit declares a charge in the same turn it was set up on the battlefield using the Deep Strike ability, add 2 to the Charge roll.</characteristic>
           </characteristics>
         </profile>
         <profile name="Gore Portal" id="a7e8-feb3-44fe-a71a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -11903,7 +11903,7 @@ When ^^**Blood Legions^^** models in your army make a Normal, Advance, Fall Back
         <constraint id="2287-ff1b-6752-5c17" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="225"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="215"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -11985,7 +11985,7 @@ When ^^**Blood Legions^^** models in your army make a Normal, Advance, Fall Back
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="450">
+        <modifier field="51b2-306e-1021-d207" type="set" value="430">
           <conditions>
             <condition childId="model" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="b074-fd98-5024-e748" shared="true" type="greaterThan" value="5"/>
           </conditions>
@@ -12403,9 +12403,9 @@ When ^^**Blood Legions^^** models in your army make a Normal, Advance, Fall Back
         <infoLink name="Blessings of Khorne" id="207a-628e-9cbe-bafa" hidden="false" targetId="e68b-b42f-6f7c-4670" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Blood-Fuelled Advance" id="2f22-140e-a602-1793" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Blood-fueled Advance" id="2f22-140e-a602-1793" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit is eligible to shoot in a turn in which it Advanced. If it does so, it can only target the closest eligible enemy unit.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models in this unit are eligible to shoot in a turn in which this unit advanced. If they do however, those models can only target the closest eligible enemy unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Attached Unit" id="abb6-1a43-0e9a-d860" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

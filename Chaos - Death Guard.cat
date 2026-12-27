@@ -3629,7 +3629,7 @@ While a ^^**Death Guard^^** unit from your army is within 7&quot; of one or more
         <categoryLink name="Battleline" id="5ffb-98f1-d25e-34bf" hidden="false" primary="true" targetId="e338-111e-d0c6-b687"/>
       </categoryLinks>
       <constraints>
-        <constraint id="e07c-d154-7b9d-ddfa" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>
+        <constraint id="e07c-d154-7b9d-ddfa" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="6"/>
         <constraint id="2ec6-3bd2-947c-e074" field="75bb-ded1-c86d-bdf0" includeChildSelections="false" scope="self" shared="true" type="max" value="3"/>
         <constraint id="a815-0db8-9af1-641b" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="max" value="0"/>
         <constraint id="a806-b081-0902-570a" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
