@@ -2517,7 +2517,7 @@
         </profile>
         <profile name="Saturnine Armor" id="8412-df42-6c5e-9702" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit embarks in a Transport, each model counts as being a Centurion model.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the purposes of Embarking within Transports, each Saturnine Terminator model counts as one Centurion model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Implacable Advance" id="36fd-9817-24ba-4eb0" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -2781,7 +2781,7 @@
       <profiles>
         <profile name="Saturnine Armor" id="65a3-eeec-a4ea-f7e7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model embarks in a Transport, it counts as being a Centurion model.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the purposes of Embarking within Transports, this model counts as one Centurion model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Salamanders Captain in Saturnine Armor" id="3db2-4397-e2e3-7f81" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">

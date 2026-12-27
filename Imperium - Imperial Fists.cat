@@ -1000,7 +1000,7 @@ Veteran Squad units from your army have an Objective Control characteristic of 
       <profiles>
         <profile name="Saturnine Armor" id="6df1-d4ce-091c-955c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model embarks in a Transport, it counts as being a Centurion model.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the purposes of Embarking within Transports, this model counts as one Centurion model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Imperial Fists Captain in Saturnine Armor" id="79d3-74f6-bbc9-aa25" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -1253,7 +1253,7 @@ Veteran Squad units from your army have an Objective Control characteristic of 
         </profile>
         <profile name="Saturnine Armor" id="fdd9-2028-2d33-c602" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit embarks in a Transport, each model counts as being a Centurion model.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the purposes of Embarking within Transports, each Saturnine Terminator model counts as one Centurion model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Implacable Advance" id="5045-38e4-b55a-0ae2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

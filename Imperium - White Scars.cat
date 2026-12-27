@@ -489,27 +489,27 @@
         </profile>
         <profile name="White Scars Bodyguard" id="6a64-4cf0-1980-82be" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within 3&quot; of one or more friendly Adeptus Astartes Infantry units, this model has the Lone Operative ability.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within 3&quot; of one or more friendly ADEPTUS ASTARTES INFANTRY units, this model has the [Lone Operative] ability.</characteristic>
           </characteristics>
         </profile>
         <profile name="Manhunters [Aura]" id="fb85-6163-c82c-d5d0" hidden="false" typeId="354c-7acb-7216-7513" typeName="Talaskar Strength">
           <characteristics>
-            <characteristic name="Ability" typeId="4848-260d-9723-fe2d">If a friendly Adeptus Astartes unit within 6&quot; of this model makes an advance roll, after that roll is made you may replace that roll with a 4.</characteristic>
+            <characteristic name="Ability" typeId="4848-260d-9723-fe2d">If a friendly ADEPTUS ASTARTES unit within 6&quot; of this model makes an Advance roll, after that roll is made you may replace that roll with a 4.</characteristic>
           </characteristics>
         </profile>
         <profile name="Fierce Brutality" id="fd62-464a-7c82-f882" hidden="false" typeId="354c-7acb-7216-7513" typeName="Talaskar Strength">
           <characteristics>
-            <characteristic name="Ability" typeId="4848-260d-9723-fe2d">Each time a model in this unit makes a melee attack, if this unit made a Charge move this turn, improve the Attacks and Strength characteristic of that attack by 1</characteristic>
+            <characteristic name="Ability" typeId="4848-260d-9723-fe2d">Each time this unit makes a Charge move, until the end of the turn, add 1 to the Attacks characteristic and add 1 to the Strength characteristic of melee weapons equipped by this model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Men of Stories" id="c3c3-5297-1f02-ab29" hidden="false" typeId="354c-7acb-7216-7513" typeName="Talaskar Strength">
           <characteristics>
-            <characteristic name="Ability" typeId="4848-260d-9723-fe2d">Whenever an enemy Character or Monster model is destroyed, you gain 1 Command Point.</characteristic>
+            <characteristic name="Ability" typeId="4848-260d-9723-fe2d">Whenever an enemy CHARACTER or MONSTER model is destroyed, you gain 1 Command Point.</characteristic>
           </characteristics>
         </profile>
         <profile name="Master of the Tribes [Aura]" id="04f4-31fd-b854-f93c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Ranged weapons equipped by friendly Adeptus Astartes Mounted units within 6&quot; of this model have [ASSAULT].</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Ranged weapons equipped by friendly ADEPTUS ASTARTES MOUNTED units within 6&quot; of this model have [ASSAULT].</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -629,7 +629,7 @@
         </profile>
         <profile name="Great Khan&apos;s Fury (Aura)" id="97d5-2959-0bdb-4fb3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Melee weapons equipped by friendly Adeptus Astartes Infantry and Mounted units within 6&quot; of this model have [LANCE].</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Melee weapons equipped by friendly ADEPTUS ASTARTES INFANTRY and MOUNTED units within 6&quot; of this model have [LANCE].</characteristic>
           </characteristics>
         </profile>
         <profile name="Damaged: 1-4 Wounds Remaining" id="54da-d412-7c15-d338" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

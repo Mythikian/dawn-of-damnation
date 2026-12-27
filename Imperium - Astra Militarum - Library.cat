@@ -4020,7 +4020,7 @@ Improve the Leadership and Objective Control characteristics of models in this u
           <profiles>
             <profile name="Leader" id="b6d-7fbe-cc9-4f92" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Cadian Shock Troops^^**, **^^Catachan Jungle Fighters^^**, **^^Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Tempestus Scions^^**</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Cadian Shock Troops^^**, **^^Catachan Jungle Fighters^^**, **^^Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Tempestus Scions^^**, **^^Valhallan Ice Warriors^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -9056,7 +9056,7 @@ Improve the Leadership and Objective Control characteristics of models in this u
           <profiles>
             <profile name="Leader" id="b70c-2b-b942-ef2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Attilan Rough Riders^^**, **^^ Cadian Shock Troops^^**, **^^ Catachan Jungle Fighters^^**, **^^ Death Korps of Krieg^^**, **^^Death Riders^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Attilan Rough Riders^^**, **^^ Cadian Shock Troops^^**, **^^ Catachan Jungle Fighters^^**, **^^ Death Korps of Krieg^^**, **^^Death Riders^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Valhallan Ice Warriors^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -10815,7 +10815,7 @@ This model cannot be selected as your **^^Warlord^^** and cannot be given Enhanc
           <profiles>
             <profile name="Leader" id="51c5-d40-229d-1830" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Cadian Shock Troops^^**, **^^Catachan Jungle Fighters^^**, **^^Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Tempestus Scions^^**</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Cadian Shock Troops^^**, **^^Catachan Jungle Fighters^^**, **^^Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Tempestus Scions^^**, **^^Valhallan Ice Warriors^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -11516,7 +11516,8 @@ While this unit is joined to a unit, it can embark within any **^^Transport^^** 
 - **^^Catachan Jungle Fighters^^**
 - **^^Death Korps of Krieg^^**
 - **^^Kasrkin^^**
-- **^^Krieg Combat Engineers^^**</characteristic>
+- **^^Krieg Combat Engineers^^**
+- **^^Valhallan Ice Warriors^^**</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -14737,7 +14738,8 @@ While this unit is joined to a unit, it can embark within any **^^Transport^^** 
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
 - ^^**Cadian Shock Troops**^^
-- **^^Kasrkin^^**</characteristic>
+- **^^Kasrkin^^**
+- **^^Valhallan Ice Warriors^^**</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -20417,7 +20419,6 @@ While this unit is joined to a unit, it can embark within any **^^Transport^^** 
             <profile name="Leader" id="aa39-ce4a-19b3-bdc7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit can be attached to the following units:
-- **^^Cadian Shock Troops^^**
 - **^^Death Korps of Krieg^^**
 - **^^Death Korps Grenadier Squad^^**
 - **^^Krieg Combat Engineers^^**</characteristic>
@@ -26916,7 +26917,7 @@ Designer&apos;s Note: Place a Servo-scribes token next to the unit, removing it 
           <profiles>
             <profile name="Leader" id="b62a-ebf5-0e8e-b121" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Cadian Shock Troops^^**, **^^Catachan Jungle Fighters^^**, **^^Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Tempestus Scions^^**,</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Cadian Shock Troops^^**, **^^Catachan Jungle Fighters^^**, **^^Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Tempestus Scions^^**, **^^Valhallan Ice Warriors^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -29653,7 +29654,8 @@ Designer&apos;s Note: Place a Servo-scribes token next to the unit, removing it 
 - **^^Death Korps of Krieg^^**
 - **^^Kasrkin^^**
 - **^^Krieg Combat Engineers^^**
-- **^^Tempestus Scions^^**</characteristic>
+- **^^Tempestus Scions^^**
+- **^^Valhallan Ice Warriors^^**</characteristic>
           </characteristics>
         </profile>
         <profile name="Icon of Discipline" id="aa3d-a77d-b364-a650" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -31170,7 +31172,7 @@ Designer&apos;s Note: Place a Servo-scribes token next to the unit, removing it 
           <profiles>
             <profile name="Leader" id="443b-f9f2-34cb-e6ec" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^ Cadian Shock Troops^^**, **^^ Catachan Jungle Fighters^^**, **^^ Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^ Cadian Shock Troops^^**, **^^ Catachan Jungle Fighters^^**, **^^ Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Valhallan Ice Warriors^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -32219,7 +32221,7 @@ Designer&apos;s Note: Place a Servo-scribes token next to the unit, removing it 
       <profiles>
         <profile name="Leader" id="134f-527b-f8e9-33bd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^ Cadian Shock Troops^^**, **^^ Catachan Jungle Fighters^^**, **^^ Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^ Cadian Shock Troops^^**, **^^ Catachan Jungle Fighters^^**, **^^ Death Korps of Krieg^^**, **^^Kasrkin^^**, **^^Krieg Combat Engineers^^**, **^^Valhallan Ice Warriors^^**</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -32814,6 +32816,10 @@ Designer&apos;s Note: Place a Servo-scribes token next to the unit, removing it 
                   <selectionEntries>
                     <selectionEntry name="Plasma gun" id="b486-a964-b2ca-2e8a" collective="true" hidden="false" import="true" type="upgrade">
                       <comment>BS3+</comment>
+                      <constraints>
+                        <constraint id="0bed-1ca7-1b0f-5444" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="6d88-bf85-57fe-588b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                      </constraints>
                       <infoLinks>
                         <infoLink name="Hazardous" id="7009-5abe-d0b1-1397" hidden="false" targetId="8367-374c-f87-c627" type="rule"/>
                         <infoLink name="Rapid Fire" id="3adf-5d4f-56c0-b60c" hidden="false" targetId="c5c8-8b58-b8b6-7786" type="rule"/>
@@ -34148,11 +34154,6 @@ Designer&apos;s Note: Place a Servo-scribes token next to the unit, removing it 
         <profile name="All Terrain Soldiers" id="3769-c4c2-9a1b-fef6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models in this unit always have Benefit of Cover. If a model in this unit would gain Benefit of Cover from other means, that model also gains a 6+ Invulnerable save.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Attached Unit" id="795b-ce7f-4a6a-2d23" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If an EPIC HERO unit from your army with the Leader ability can be attached to a CADIAN SHOCK TROOPS, it can be attached to this unit instead.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -39675,7 +39676,7 @@ In addition:
             <infoLink name="Shock Trooper" id="e12e-0709-ea4b-7331" hidden="false" targetId="ea09-3364-e6cd-2ffe" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="583c-e55f-8565-9d82" type="increment" value="1">
+            <modifier field="b711-96ea-4d8d-9b50" type="increment" value="1">
               <conditions>
                 <condition childId="6cde-8184-17ec-fa24" childName="2 Valhallan Sergeant and 18 Valhallan Ice Warriors" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
               </conditions>
@@ -39704,7 +39705,7 @@ In addition:
             <infoLink name="Shock Trooper" id="669a-1aeb-dc94-1204" hidden="false" targetId="ea09-3364-e6cd-2ffe" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="583c-e55f-8565-9d82" type="increment" value="1">
+            <modifier field="2098-a7db-d99b-b6ff" type="increment" value="1">
               <conditions>
                 <condition childId="6cde-8184-17ec-fa24" childName="2 Valhallan Sergeant and 18 Valhallan Ice Warriors" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
               </conditions>
@@ -39733,7 +39734,7 @@ In addition:
             <infoLink name="Shock Trooper" id="e4a2-8cd0-881f-17e7" hidden="false" targetId="ea09-3364-e6cd-2ffe" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="583c-e55f-8565-9d82" type="increment" value="1">
+            <modifier field="9113-4cba-2de4-ea5c" type="increment" value="1">
               <conditions>
                 <condition childId="6cde-8184-17ec-fa24" childName="2 Valhallan Sergeant and 18 Valhallan Ice Warriors" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
               </conditions>
