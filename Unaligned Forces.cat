@@ -44,10 +44,10 @@
     <categoryEntry name="Hrud" id="7f3e-c109-6646-8255" hidden="false"/>
   </categoryEntries>
   <entryLinks>
-    <entryLink name="Ambull [Legends]" id="60d8-7d2-71d-6e4a" hidden="false" import="true" targetId="e85b-17c7-1ad9-8375" type="selectionEntry"/>
-    <entryLink name="Guardian Drone [Legends]" id="da3c-7385-5909-abd5" hidden="false" import="true" targetId="e3ba-7f87-c32-229" type="selectionEntry"/>
-    <entryLink name="Spindle Drones [Legends]" id="4ad3-7c1d-33a0-9852" hidden="false" import="true" targetId="da76-e18f-523e-d45a" type="selectionEntry"/>
-    <entryLink name="The Archivist [Legends]" id="5716-86b8-dbda-f28a" hidden="false" import="true" targetId="11b2-8348-ae67-fa98" type="selectionEntry"/>
+    <entryLink name="Ambull" id="60d8-7d2-71d-6e4a" hidden="false" import="true" targetId="e85b-17c7-1ad9-8375" type="selectionEntry"/>
+    <entryLink name="Guardian Drone" id="da3c-7385-5909-abd5" hidden="false" import="true" targetId="e3ba-7f87-c32-229" type="selectionEntry"/>
+    <entryLink name="Spindle Drones" id="4ad3-7c1d-33a0-9852" hidden="false" import="true" targetId="da76-e18f-523e-d45a" type="selectionEntry"/>
+    <entryLink name="The Archivist" id="5716-86b8-dbda-f28a" hidden="false" import="true" targetId="11b2-8348-ae67-fa98" type="selectionEntry"/>
     <entryLink name="Sentry Gun" id="5aa0-78d6-5aa4-15de" hidden="false" import="true" targetId="983d-b163-dc9f-3c54" type="selectionEntry"/>
     <entryLink name="Searchlight" id="977c-a27d-7164-02f2" hidden="false" import="true" targetId="61f3-ff33-ec7a-3546" type="selectionEntry"/>
     <entryLink name="Hrud" id="ae44-3f75-11fc-268a" hidden="false" import="true" targetId="e34f-aff0-0eee-7e35" type="selectionEntry"/>
@@ -1213,9 +1213,9 @@ Designer’s Note: Place two Borewyrm Infestation tokens next to this model, re
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">0</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="Aura of Entropy (Aura)" id="516b-23a7-af91-69a6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+                <profile name="Aura of Entropy" id="516b-23a7-af91-69a6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of the Movement phase, roll a D6. On a 2+ all units within 3&quot; of this unit take D3 mortal wounds.</characteristic>
+                    <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of the Movement phase, roll a D6. On a 2+ all other units within 3&quot; of models in this unit take D3 mortal wounds.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

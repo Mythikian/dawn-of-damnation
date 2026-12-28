@@ -9700,7 +9700,7 @@
         <categoryLink name="Vanguard Invader" id="68ef-22dd-7831-b1f1" primary="false" targetId="5ff0-d52d-e2b8-9de"/>
         <categoryLink name="Ymgarl" id="0a13-0d4d-0894-76aa" hidden="false" primary="false" targetId="e11b-c47c-387d-5b45"/>
         <categoryLink name="Psyker" id="bd05-5021-b127-d023" hidden="false" primary="false" targetId="13bf-2bee-3ae0-b414"/>
-        <categoryLink name="Synapse" id="7824-5486-67e0-43c1" hidden="false" primary="false" targetId="4129-a453-686a-d38a"/>
+        <categoryLink name="Synapse" id="19fe-7a76-b0d6-433a" hidden="false" primary="false" targetId="4129-a453-686a-d38a"/>
       </categoryLinks>
       <constraints>
         <constraint id="287f-54d7-98ad-2672" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>
@@ -9709,7 +9709,7 @@
         <constraint id="34e2-b747-d4ee-4ebf" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -9828,7 +9828,7 @@
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="200">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition id="dd5e-4fef-c2f3-24c9" childId="model" field="selections" includeChildSelections="true" scope="b1af-7114-31a2-c031" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -9889,7 +9889,8 @@
                             <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
                             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">
+</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>

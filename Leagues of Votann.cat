@@ -12009,7 +12009,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Iron Eagle Gyrocopter" id="2121-3331-84a6-91b5" hidden="false" import="true" sortIndex="2" type="model">
+        <selectionEntry name="Iron Eagle Gyrocopter" id="2121-3331-84a6-91b5" hidden="false" import="true" sortIndex="2" type="upgrade">
           <constraints>
             <constraint id="222d-8b3d-c197-de32" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="23be-7af5-a9a9-237b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
