@@ -9996,7 +9996,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <infoLink name="Twin-linked" id="d885-1372-0be5-5be0" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                       </infoLinks>
                       <profiles>
-                        <profile name="Psycannon" id="29a1-1860-7a3c-c42f" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                        <profile name="Twin Psycannon" id="29a1-1860-7a3c-c42f" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                           <characteristics>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>

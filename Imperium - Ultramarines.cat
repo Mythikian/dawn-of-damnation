@@ -770,6 +770,11 @@ If your army includes one or more of the Vehicle models listed below, Sergeant C
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Weapons equipped by models in this unit have the Devastating Wounds ability against BEASTS, MONSTER, and SWARM units.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Attached Unit" id="6cc9-cfc0-ffe1-106c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a character unit from your army with the Leader ability can be attached to a Sternguard Veteran Squad, it can be attached to this unit instead.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <selectionEntryGroups>
         <selectionEntryGroup name="Tyrannic War Veterans" id="e2ae-fabb-40ec-dc8c" defaultSelectionEntryId="3c2c-14d4-2669-7f63" hidden="false" sortIndex="2">
@@ -909,7 +914,7 @@ If your army includes one or more of the Vehicle models listed below, Sergeant C
                         <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
                         <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
                         <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Tyranids 4+</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Monster 4+</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>

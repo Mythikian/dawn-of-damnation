@@ -19283,7 +19283,11 @@ For the purposes of determining which models in this unit can embark within a ^^
         </profile>
         <profile name="Leader" id="a37d-04f4-bf0d-9bd6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: Inquisitorial Agents</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: 
+■ Inquisitorial Agents
+
+
+*You can attach this model to an INQUISITORIAL AGENTS unit, even if one INQUISITOR unit has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.*</characteristic>
           </characteristics>
         </profile>
         <profile name="Enhanced Weaponry" id="4c20-3c38-f950-6b71" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -19298,7 +19302,7 @@ For the purposes of determining which models in this unit can embark within a ^^
         </profile>
         <profile name="A Weaponsmith, Not a Warlord" id="15f3-efc4-5092-be39" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model cannot be selected to be your Warlord. While an INQUISITOR model is leading a unit that includes one or more JOKAERO WEAPONSMITH models, the Objective Control characteristic of JOKAERO WEAPONSMITH models in that unit is 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model cannot be selected to be your Warlord. While an INQUISITOR model is leading a unit that includes this model, the Objective Control characteristic of this model in that unit is 1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
