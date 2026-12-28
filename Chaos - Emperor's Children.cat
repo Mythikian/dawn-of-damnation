@@ -9077,7 +9077,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
         </profile>
         <profile name="Leader" id="6514-4eb3-587f-b747" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Infractors; Teratas, Tormentors^^**</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units: **^^Infractors; Teratas; Tormentors^^**</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -10411,7 +10411,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
         </profile>
         <profile name="Unrestrained Sensation (Aura)" id="9693-2d23-2a3c-34e4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly Emperor&apos;s Children unit is within 6&quot; of this model, each time that unit advances, until the end of the turn, weapons equipped my models in that unit gain [SUSTAINED HITS 1], and attacks made by models in that unit ignore negative hit modifiers.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly EMPEROR&apos;S CHILDREN unit is within 6&quot; of this model, each time that unit Advances, until the end of the turn, weapons equipped my models in that unit gain [SUSTAINED HITS 1], and attacks made by models in that unit ignore negative hit modifiers.</characteristic>
           </characteristics>
         </profile>
         <profile name="Devoted to Destruction" id="c906-e2c3-d6d6-a52c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -13848,7 +13848,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
         </profile>
         <profile name="Sonic Wake" id="b7df-4ff1-1e66-7d10" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit Advances, until the end of the turn: Ranged weapons equipped by models in this unit gain [LETHAL HITS].</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit Advances, until the end of the turn, ranged weapons equipped by models in this unit gain [LETHAL HITS].</characteristic>
           </characteristics>
         </profile>
         <profile name="Attached Unit" id="fdd1-8827-cc47-aa55" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

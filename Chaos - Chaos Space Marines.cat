@@ -26494,18 +26494,12 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
         </profile>
         <profile name="Indynabula Array" id="8104-85e1-7566-4d23" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly HERETIC ASTARTES VEHICLE model within 3&quot; of this model that has not been targeted by the Master of Mechanisms ability this turn. That VEHICLE model regains up to D3 lost wounds and, until the start of your next Command phase, each time that VEHICLE makes an attack, it gains [DEVASTATING WOUNDS]. A unit targeted by this ability cannot benefit from the Master of Mechanisms ability this turn.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly HERETIC ASTARTES VEHICLE model within 3&quot; of this model that has not been targeted by the Master of Mechanisms ability this turn. That VEHICLE model regains up to D3 lost wounds and, until the start of your next Command phase, weapons equipped by that model gain the [DEVASTATING WOUNDS] ability. A unit targeted by this ability cannot benefit from the Master of Mechanisms ability this turn.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Master of the Forge Reborn" id="89c3-d3de-b85e-b066" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Red Corsair Forge Master" id="89c3-d3de-b85e-b066" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this model and any unit it is attached to is selected to shoot or fight, you can choose to have this model and its unit add 1 to any Hit rolls and Wound rolls made against enemy MONSTER or VEHICLE units until the end of the phase.
-
-
-
-
-
-</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this model and any unit it is attached to is selected to shoot or fight, you can choose to have this model and its unit add 1 to any Hit rolls and Wound rolls made for attacks against enemy MONSTER or VEHICLE units until the end of the phase.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -29717,14 +29711,14 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">The first time this model is destroyed, roll one D6 at the end of the phase. On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Relentless Butchery" id="66a3-f6bf-753f-d0ce" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Lord of the Crimson Sabres" id="66a3-f6bf-753f-d0ce" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, each time a model in that unit scores a Critical Hit with a melee weapon that weapon scores an additional hit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Inferno bolt pistol" id="a660-fc15-4054-e19e" collective="false" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Plasma pistol" id="a660-fc15-4054-e19e" collective="false" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="a863-7c4b-87d4-8f37" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="2b14-7fe1-eefb-d7bb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -29734,17 +29728,29 @@ This unit cannot join an Attached unit, and only ^^**Huron Blackheart**^^ can jo
           </costs>
           <infoLinks>
             <infoLink name="Pistol" id="57c3-825f-3374-7330" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+            <infoLink name="Hazardous" id="a732-d23c-0ac6-3ab3" hidden="false" targetId="8367-374c-f87-c627" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Inferno bolt pistol" id="fac5-ec60-773e-4591" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="➤ Plasma pistol - standard" id="fac5-ec60-773e-4591" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-                <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-                <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+                <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
                 <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
                 <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="➤ Plasma pistol - supercharge" id="1886-c176-955e-9350" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+                <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+                <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Hazardous, Pistol</characteristic>
               </characteristics>
             </profile>
           </profiles>
