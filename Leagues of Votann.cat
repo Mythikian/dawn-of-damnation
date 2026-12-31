@@ -107,7 +107,7 @@
     <entryLink name="Iron Eagle Gyrocopter" id="b5b5-8531-481d-b0ea" hidden="false" import="true" targetId="293a-ef96-56e5-3bfd" type="selectionEntry"/>
     <entryLink name="Land Train" id="a3f5-dd7a-d0df-9325" hidden="false" import="true" targetId="ea54-7f84-a1f3-7810" type="selectionEntry"/>
     <entryLink name="Leviathan Super-Heavy Assault Transport" id="e39a-912f-34b0-7922" hidden="false" import="true" targetId="e7b5-a386-3aba-964a" type="selectionEntry"/>
-    <entryLink name="Iron Master Marvi" id="7f73-0acb-f4be-b5d4" hidden="false" import="true" targetId="70f0-06dc-9b6e-face" type="selectionEntry"/>
+    <entryLink name="Forge-master Marvi" id="7f73-0acb-f4be-b5d4" hidden="false" import="true" targetId="70f0-06dc-9b6e-face" type="selectionEntry"/>
     <entryLink name="Yagdmeister" id="e3e2-3617-eb33-9dc0" hidden="false" import="true" targetId="32ce-7c3f-dbac-3ca3" type="selectionEntry"/>
     <entryLink name="Goliath Mega-Cannon" id="cf26-b6dd-e092-0f42" hidden="false" import="true" targetId="67be-9db3-c175-c796" type="selectionEntry"/>
     <entryLink name="Skalvian Explorator" id="ca06-5a62-39e0-f0a9" hidden="false" import="true" targetId="d354-8f74-2ebd-8360" type="selectionEntry"/>
@@ -10324,8 +10324,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                         <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
                         <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                         <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">
-</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -10381,7 +10380,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                     <constraint id="9b36-035b-8921-341e" field="selections" scope="parent" shared="true" type="min" value="1"/>
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry name="Gravitic chain-blade" id="8def-6717-6352-9402" collective="true" hidden="false" import="true" type="upgrade">
+                    <selectionEntry name="Gravitic chain-blade" id="8def-6717-6352-9402" hidden="false" import="true" type="upgrade">
                       <infoLinks>
                         <infoLink name="Anti-" id="76b2-427d-0e10-1a29" hidden="false" targetId="4111-82e3-9444-e942" type="rule"/>
                       </infoLinks>
@@ -10399,7 +10398,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                         </profile>
                       </profiles>
                     </selectionEntry>
-                    <selectionEntry name="Plasma axe" id="5917-650d-5b40-b265" collective="true" hidden="false" import="true" type="upgrade">
+                    <selectionEntry name="Plasma axe" id="5917-650d-5b40-b265" hidden="false" import="true" type="upgrade">
                       <profiles>
                         <profile name="Plasma axe" id="bd33-b59d-51fd-0d60" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
                           <characteristics>
@@ -10409,8 +10408,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
                             <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
                             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">
-</characteristic>
+                            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -12024,7 +12022,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
       <profiles>
         <profile name="Aerial Recon Datalink" id="2288-f23c-9af4-f594" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, select one enemy unit visible to this model. Until the end of the phase: Friendly Leagues of Votann units that target that enemy unit may re-roll hit rolls of 1 when targeting that unit.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Shooting phase, select one enemy unit within 18&quot; of and visible to this unit. Until the end of the phase, each time a friendly Leagues of Votann model makes an attack that targets that unit, re-roll a Hit roll of 1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12925,7 +12923,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <categoryLink name="Character" id="bbeb-4801-d135-fb04" hidden="false" primary="false" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Leagues of Votann" id="ba25-7539-74a4-3efe" hidden="false" primary="false" targetId="8474-765-16a9-f00d"/>
         <categoryLink name="Brôkhyr" id="a559-081b-bd39-0707" hidden="false" primary="false" targetId="6da3-60ef-f488-dca3"/>
-        <categoryLink name="Iron Master Marvi" id="7ed0-ffcb-fe6f-bb90" hidden="false" primary="false" targetId="dc9c-6314-a3ee-de7a"/>
+        <categoryLink name="Forge-master Marvi" id="7ed0-ffcb-fe6f-bb90" hidden="false" primary="false" targetId="dc9c-6314-a3ee-de7a"/>
       </categoryLinks>
       <constraints>
         <constraint id="61ef-ec9e-97cb-cbe2" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
