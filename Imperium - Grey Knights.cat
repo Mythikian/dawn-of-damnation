@@ -690,15 +690,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear" id="fd28-638b-3f01-c9dd" hidden="false" sortIndex="4">
           <entryLinks>
-            <entryLink name="Storm bolter" id="a821-6be6-3e28-c6b0" hidden="false" import="true" targetId="18c1-d4b5-0ff0-4808" type="selectionEntry">
-              <constraints>
-                <constraint id="5644-155f-84a2-4e06" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                <constraint id="1517-2a2a-e84a-56c5" field="selections" scope="parent" shared="true" type="min" value="1"/>
-              </constraints>
-              <entryLinks>
-                <entryLink name="Weapon Upgrades" id="5a02-c157-e39b-a920" hidden="false" import="true" targetId="0d47-adec-f8da-f1be" type="selectionEntryGroup"/>
-              </entryLinks>
-            </entryLink>
+            <entryLink name="Storm bolter" id="24a6-a162-4e4e-8b77" hidden="false" import="true" targetId="18c1-d4b5-0ff0-4808" type="selectionEntry"/>
           </entryLinks>
           <selectionEntries>
             <selectionEntry name="Nemesis force weapon" id="e4f1-7c06-108f-dda3" collective="true" hidden="false" import="true" type="upgrade">
@@ -9817,7 +9809,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
         <constraint id="3110-c339-b6bd-2425" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -9899,7 +9891,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="300">
+        <modifier field="51b2-306e-1021-d207" type="set" value="270">
           <conditions>
             <condition id="9840-e9b7-dddb-6f6c" childId="model" childName="model" field="selections" scope="a662-73fd-7085-4514" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -9930,7 +9922,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                     <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">12&quot;</characteristic>
                     <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
-                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">5</characteristic>
+                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
                   </characteristics>
@@ -10793,18 +10785,19 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
             </selectionEntry>
           </selectionEntries>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Ranged Weapon" id="4a6a-d771-9f83-10cf" defaultSelectionEntryId="aa99-0e40-50a5-233b" hidden="false">
+            <selectionEntryGroup name="Ranged Weapon" id="a47a-028a-73ac-c976" defaultSelectionEntryId="aa99-0e40-50a5-233b" hidden="false">
               <constraints>
-                <constraint id="a19a-d9d1-b6e1-f7cc" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                <constraint id="6c97-81eb-b441-18b2" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="99a1-23e1-0814-d788" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="1ded-7330-e705-8e94" field="selections" scope="parent" shared="true" type="min" value="1"/>
               </constraints>
               <selectionEntries>
-                <selectionEntry name="Psycannon" id="b83d-6050-c6eb-4efa" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Twin Psycannon" id="ef9b-981b-ec62-4f84" collective="true" hidden="false" import="true" type="upgrade">
                   <infoLinks>
-                    <infoLink name="Psychic" id="8967-46bb-ef79-990c" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Psychic" id="7505-b8a7-350a-e9a2" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Twin-linked" id="15b3-f69d-4f0e-dd7f" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Psycannon" id="9ce2-8ecc-5311-e59f" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Twin Psycannon" id="5481-4f39-9fcb-810e" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
@@ -10812,19 +10805,20 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic, Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
                 </selectionEntry>
-                <selectionEntry name="Psilencer" id="aa99-0e40-50a5-233b" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Twin Psilencer" id="a00b-53d9-166d-8bfa" collective="true" hidden="false" import="true" type="upgrade">
                   <infoLinks>
-                    <infoLink name="Precision" id="0aa7-efa7-fefe-6839" hidden="false" targetId="9143-31ae-e0a6-6007" type="rule"/>
-                    <infoLink name="Psychic" id="5978-989a-5c60-a05c" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
-                    <infoLink name="Sustained Hits" id="d945-b1df-ee36-7d9c" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
+                    <infoLink name="Precision" id="b2e2-f292-a790-4344" hidden="false" targetId="9143-31ae-e0a6-6007" type="rule"/>
+                    <infoLink name="Psychic" id="ff7d-571d-e7cd-3598" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Sustained Hits" id="a251-741c-bb67-759f" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
+                    <infoLink name="Twin-linked" id="2f8e-6193-29ce-206b" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Psilencer" id="e604-6789-c9cc-f71b" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Twin Psilencer" id="2174-f31f-54f8-ab33" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">6</characteristic>
@@ -10832,7 +10826,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Precision, Psychic, Sustained Hits 1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Precision, Psychic, Sustained Hits 1, Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -11098,12 +11092,13 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                 <constraint id="9413-7710-a1a4-c69f" field="selections" scope="parent" shared="true" type="min" value="1"/>
               </constraints>
               <selectionEntries>
-                <selectionEntry name="Psycannon" id="1433-16f2-a5d3-c90e" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Twin Psycannon" id="1433-16f2-a5d3-c90e" collective="true" hidden="false" import="true" type="upgrade">
                   <infoLinks>
                     <infoLink name="Psychic" id="a9db-8fd6-6f61-1106" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Twin-linked" id="09cd-c41f-6fc3-9497" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Psycannon" id="9a9b-4b77-d7dd-0f0d" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Twin Psycannon" id="9a9b-4b77-d7dd-0f0d" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
@@ -11111,19 +11106,20 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic, Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
                 </selectionEntry>
-                <selectionEntry name="Psilencer" id="f589-5607-459b-5fab" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Twin Psilencer" id="f589-5607-459b-5fab" collective="true" hidden="false" import="true" type="upgrade">
                   <infoLinks>
                     <infoLink name="Precision" id="3a23-600b-54c0-fb56" hidden="false" targetId="9143-31ae-e0a6-6007" type="rule"/>
                     <infoLink name="Psychic" id="643d-fa2d-d51a-1da1" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
                     <infoLink name="Sustained Hits" id="ad43-fbe6-7f22-399c" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
+                    <infoLink name="Twin-linked" id="1268-3e3c-c1ad-5ff8" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Psilencer" id="f67f-bdc9-899e-be9c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Twin Psilencer" id="f67f-bdc9-899e-be9c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">6</characteristic>
@@ -11131,7 +11127,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Precision, Psychic, Sustained Hits 1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Precision, Psychic, Sustained Hits 1, Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -11368,18 +11364,19 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Ranged Weapon" id="e654-7e7b-e133-70b0" defaultSelectionEntryId="aa99-0e40-50a5-233b" hidden="false">
+            <selectionEntryGroup name="Ranged Weapon" id="cc36-e964-5958-0f27" defaultSelectionEntryId="aa99-0e40-50a5-233b" hidden="false">
               <constraints>
-                <constraint id="5aa5-e872-cf3f-9dfd" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                <constraint id="f11e-3a47-d9b5-3b5d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="f2e5-779b-ab9a-0b53" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="3a4e-fa64-87c5-ac15" field="selections" scope="parent" shared="true" type="min" value="1"/>
               </constraints>
               <selectionEntries>
-                <selectionEntry name="Psycannon" id="7f1e-f20c-8078-0856" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Twin Psycannon" id="292e-119f-eff1-0c64" collective="true" hidden="false" import="true" type="upgrade">
                   <infoLinks>
-                    <infoLink name="Psychic" id="ae36-b890-2b5a-0fd4" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Psychic" id="5ca8-5740-6b91-039e" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Twin-linked" id="b2de-6716-b760-7989" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Psycannon" id="5a01-8292-de6a-4ed5" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Twin Psycannon" id="c9fc-1526-49f7-6603" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
@@ -11387,19 +11384,20 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic, Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
                 </selectionEntry>
-                <selectionEntry name="Psilencer" id="f585-2dbe-1d7b-e846" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Twin Psilencer" id="830a-69f6-85fc-4a7a" collective="true" hidden="false" import="true" type="upgrade">
                   <infoLinks>
-                    <infoLink name="Precision" id="57ad-e7c5-b657-5435" hidden="false" targetId="9143-31ae-e0a6-6007" type="rule"/>
-                    <infoLink name="Psychic" id="d0c7-0bad-bc48-0d1a" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
-                    <infoLink name="Sustained Hits" id="e077-d507-05e4-5b2f" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
+                    <infoLink name="Precision" id="a417-9a8d-8872-3ae4" hidden="false" targetId="9143-31ae-e0a6-6007" type="rule"/>
+                    <infoLink name="Psychic" id="e699-b698-9653-ea1b" hidden="false" targetId="e9c4-2bb8-12ee-cd1b" type="rule"/>
+                    <infoLink name="Sustained Hits" id="c21e-c724-0414-859a" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
+                    <infoLink name="Twin-linked" id="8957-a83f-8c27-87e8" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Psilencer" id="b670-39fc-1457-a9b8" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Twin Psilencer" id="654f-6b48-30c9-a729" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">6</characteristic>
@@ -11407,7 +11405,7 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Precision, Psychic, Sustained Hits 1</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Precision, Psychic, Sustained Hits 1, Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -11417,6 +11415,28 @@ Each time you target this unit with a Stratagem, roll one D6, adding 1 to the re
           </selectionEntryGroups>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Twin storm bolter" id="6425-ec38-f1f4-7db5" hidden="false" import="true" type="upgrade">
+      <comment>BS2+</comment>
+      <categoryLinks>
+        <categoryLink name="Ranged Weapon" id="4f45-9f4d-9d4b-da66" hidden="false" primary="false" targetId="eeda-8544-a2f3-3fab"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Rapid Fire" id="adc8-32cf-e61d-3b1a" hidden="false" targetId="c5c8-8b58-b8b6-7786" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Storm bolter" id="3515-0d11-1634-65c0" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

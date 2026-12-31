@@ -5624,13 +5624,13 @@ You can attach this model to one of the above units even if one Captain, Chapter
             <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">9</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">8</characteristic>
-            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">5+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
           </characteristics>
         </profile>
         <profile name="Crusader&apos;s Litany [Aura]" id="79f2-dc67-c96c-c063" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly **^^BLACK TEMPLARS^^** unit is within 6&quot; of this model, each time a model in that unit makes a melee attack, you can re-roll a Wound roll of 1. If that unit is below its Starting Strength, you can re-roll the Wound roll instead.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly **^^BLACK TEMPLARS INFANTRY^^** unit is within 6&quot; of this model, each time a model in that unit makes a melee attack, you can re-roll a Wound roll of 1. If that unit is below Half Strength, you can re-roll the Wound roll instead.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -5738,8 +5738,7 @@ You can attach this model to one of the above units even if one Captain, Chapter
                         <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
                         <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+1</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">
-</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c"/>
                       </characteristics>
                     </profile>
                   </profiles>
