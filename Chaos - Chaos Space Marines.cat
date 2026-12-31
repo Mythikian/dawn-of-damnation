@@ -1881,7 +1881,11 @@
         <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
       </costs>
     </entryLink>
-    <entryLink name="Vindicator Laser Destroyer" id="46cc-7bfb-9693-ea7f" hidden="false" import="true" targetId="128d-5011-8e6-45a6" type="selectionEntry"/>
+    <entryLink name="Vindicator Laser Destroyer" id="46cc-7bfb-9693-ea7f" hidden="false" import="true" targetId="128d-5011-8e6-45a6" type="selectionEntry">
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="5ff7-9dd4-4959-7308" hidden="false" targetId="fd69-68cc-5d63-c84d" type="rule"/>
+      </infoLinks>
+    </entryLink>
     <entryLink name="Armanneus Valthex" id="4c2a-805b-2416-b7f6" hidden="false" import="true" targetId="eea5-9881-46df-f8de" type="selectionEntry"/>
     <entryLink name="Drop Pod" id="9c23-dceb-61a2-5984" hidden="false" import="true" targetId="6091-e91b-9c3f-84bb" type="selectionEntry"/>
     <entryLink name="Warsmith" id="c197-c841-ad85-43f4" hidden="false" import="true" targetId="51d5-a48a-a7fd-66e3" type="selectionEntry"/>

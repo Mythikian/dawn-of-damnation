@@ -499,7 +499,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Asdrubael Vect" id="e9c2-79d6-110e-d7cc" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Asdrubael Vect" id="e9c2-79d6-110e-d7cc" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Epic Hero" id="d2cf-c0a9-e44c-8bf7" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
         <categoryLink name="Character" id="2621-7d61-54c8-f7cf" hidden="false" primary="false" targetId="9cfd-1c32-585f-7d5c"/>
@@ -532,6 +532,7 @@
       <infoLinks>
         <infoLink name="Power from Pain" id="118f-19a2-15f1-43ab" hidden="false" targetId="5e02-2ddc-f55-e6dd" type="rule"/>
         <infoLink name="Invulnerable Save (4+)" id="332e-8891-450b-a3ce" hidden="false" targetId="5b77-29f8-7b77-75e3" type="profile"/>
+        <infoLink name="Leader" id="e6a0-b7d6-09e3-789e" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
@@ -569,6 +570,14 @@
         <profile name="Kabal of the Black Heart" id="0f04-dbe4-28bc-5471" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Wound roll.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="6345-f5da-5150-9248" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
+■ Hand of the Archon
+■ Incubi
+■ Kabalite Warriors</characteristic>
           </characteristics>
         </profile>
       </profiles>
