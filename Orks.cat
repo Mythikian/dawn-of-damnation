@@ -22849,47 +22849,6 @@ Designer’s Note: Place a Squig Mine token next to the model, removing it once 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Metal mountain choppa" id="17e0-97cd-d263-9473" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="b9ab-e963-1f40-aa7b" field="selections" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="90eb-641a-617a-cc6c" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <profiles>
-            <profile name="Metal mountain choppa" id="acc6-4ad8-f522-1402" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-              <characteristics>
-                <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-                <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
-                <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-                <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
-                <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-                <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Big slugga" id="2880-702f-ff45-c162" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="ad03-3df4-8f53-2f93" field="selections" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="0017-90e2-69d7-ac7c" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <infoLinks>
-            <infoLink name="Pistol" id="82fd-3f9c-f8c8-7a3d" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
-          </infoLinks>
-          <profiles>
-            <profile name="Big slugga" id="f68e-a074-15b1-0536" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
-              <characteristics>
-                <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
-                <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-                <characteristic name="BS" typeId="94d-8a98-cf90-183e">5+</characteristic>
-                <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
-                <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
-                <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
         <selectionEntry name="Nikkit" id="dd9e-f3e0-214e-03d5" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="9253-8f09-fea2-a6de" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -22911,7 +22870,7 @@ Designer’s Note: Place a Squig Mine token next to the model, removing it once 
             </profile>
             <profile name="Stolen Ammo (Nikkit)" id="5de3-88ee-4b93-4c03" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Ranged weapons equipped by this Gorzag Gitstompa models in this unit have [SUSTAINED HITS 3].</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Ranged weapons equipped by Gorzag Gitstompa models in this unit have [SUSTAINED HITS 3].</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -22934,6 +22893,55 @@ Designer’s Note: Place a Squig Mine token next to the model, removing it once 
                     <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
                     <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
                     <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntry>
+        <selectionEntry name="Gorzag Gitstompa" id="ca3e-4bac-c117-d976" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="9dd2-b7da-8986-66c0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="7567-3a97-91b1-57ea" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Big slugga" id="2880-702f-ff45-c162" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="ad03-3df4-8f53-2f93" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="0017-90e2-69d7-ac7c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Pistol" id="82fd-3f9c-f8c8-7a3d" hidden="false" targetId="8bf7-8812-923d-29e4" type="rule"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Big slugga" id="f68e-a074-15b1-0536" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">5+</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Metal mountain choppa" id="17e0-97cd-d263-9473" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="b9ab-e963-1f40-aa7b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="90eb-641a-617a-cc6c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Metal mountain choppa" id="acc6-4ad8-f522-1402" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
                   </characteristics>
                 </profile>
               </profiles>

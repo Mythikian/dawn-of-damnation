@@ -7502,6 +7502,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
             <modifier field="name" type="append" value="4+"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Guerrilla Adepts" id="6a37-b457-21dc-60c4" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Berehk Stornbröw" id="e464-045d-e468-5602" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -7740,6 +7741,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <infoLink name="Leader" id="f199-16cd-b83a-6c69" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
         <infoLink name="Feel No Pain" id="1dbf-caba-3e76-99f6" hidden="false" targetId="9bf4-280f-bbe2-6fbb" type="rule"/>
         <infoLink name="Infiltrators" id="ac12-b1d9-ddf6-eb59" hidden="false" targetId="c05d-f4c3-f091-4938" type="rule"/>
+        <infoLink name="Guerrilla Adepts" id="d775-8f6f-37fd-7d02" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Grendl Grendlsen" id="0aa3-a0c6-742d-956c" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -8594,7 +8596,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <constraint id="02b1-9bf0-5565-b287" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="3"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -8676,7 +8678,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </modifierGroup>
       </modifierGroups>
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="320">
+        <modifier field="51b2-306e-1021-d207" type="set" value="300">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="a5d7-2dd1-a3bd-c7bf" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -8819,6 +8821,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
             <modifier field="name" type="append" value="D6+2"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Guerrilla Adepts" id="328a-633c-6839-97fc" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Colossus War-Fortress" id="bc06-6a6f-94d3-10c3" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -8979,6 +8982,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
             <modifier field="name" type="append" value="D6+2"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Guerrilla Adepts" id="27ca-b942-8099-be0f" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Cyclops War-Fortress" id="b18c-d679-1940-9e50" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -10978,6 +10982,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         <infoLink name="Prioritised Efficiency" id="74ce-8854-e99a-3846" hidden="false" targetId="351a-a702-9080-7f08" type="rule"/>
         <infoLink name="Ignores Cover" id="8b9f-3311-70ce-8cb5" hidden="false" targetId="4640-43e7-30b-215a" type="rule"/>
         <infoLink name="Twin-linked" id="1d23-f996-d95d-c602" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
+        <infoLink name="Guerrilla Adepts" id="539a-b76c-5f2d-474a" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Surtr Pattern Exo-Walker" id="6f86-465e-52e7-193b" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -11490,6 +11495,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
       <infoLinks>
         <infoLink name="Prioritised Efficiency" id="8ff4-055d-8fce-3713" hidden="false" targetId="351a-a702-9080-7f08" type="rule"/>
         <infoLink name="Leader" id="a8fe-b65d-e5f5-e860" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Guerrilla Adepts" id="1e3a-dfb0-9235-7fa1" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Orrin Grimjarl" id="897b-7d0d-b4d3-7544" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12232,6 +12238,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
           </modifiers>
         </infoLink>
         <infoLink name="Firebase Control (Aura)" id="e6ee-2cef-32e6-6155" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
+        <infoLink name="Guerrilla Adepts" id="1060-3976-d13a-79da" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Land Train" id="b890-0965-0c59-66db" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12441,6 +12448,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
           </modifiers>
         </infoLink>
         <infoLink name="Firebase Control (Aura)" id="6105-674f-2550-56b0" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
+        <infoLink name="Guerrilla Adepts" id="f35e-1697-cdc0-9442" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Leviathan Super-Heavy Assault Transport" id="c8e4-c952-4a16-7d32" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12628,6 +12636,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
         </infoLink>
         <infoLink name="Hover" id="017f-62f4-e86a-3f27" hidden="false" targetId="eec5-5f54-9c03-c305" type="rule"/>
         <infoLink name="Firebase Control (Aura)" id="5b28-0e1e-8beb-5d03" hidden="false" targetId="d890-09df-9ccc-0d3b" type="profile"/>
+        <infoLink name="Guerrilla Adepts" id="3731-ed1f-5f91-ae4a" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Overlord Armoured Airship" id="0582-4b30-72dd-43ed" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -12942,6 +12951,7 @@ At the start of the Declare Battle Formations step, you can select one ^^**Hernk
       <infoLinks>
         <infoLink name="Prioritised Efficiency" id="3a04-1a4a-4f30-ad53" hidden="false" targetId="351a-a702-9080-7f08" type="rule"/>
         <infoLink name="Leader" id="5302-82f2-9f25-ef4e" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Guerrilla Adepts" id="2a27-0455-278d-e468" hidden="false" targetId="3ec4-7c77-e372-884e" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Forge-master Marvi" id="0787-49ba-95bc-5d31" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">

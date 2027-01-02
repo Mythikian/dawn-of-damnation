@@ -16760,7 +16760,7 @@ Reactive Defense Matrix: Models in that unit have an Invulnerable Save 5+. If th
             <profile name="Experimental twin plasma rifle" id="932b-3aad-ae2e-f6bd" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
-                <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
+                <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3</characteristic>
                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
                 <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
                 <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
@@ -17602,7 +17602,7 @@ Feral Surge: Improve this model’s Bonding Knife attacks characteristic by 2 an
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Ranghon Warrior w/ Heavy burst cannon" id="1ffe-dfc4-e746-50ea" hidden="false" import="true" type="model">
+            <selectionEntry name="Ranghon Warrior w/ Heavy burst rifle" id="1ffe-dfc4-e746-50ea" hidden="false" import="true" type="model">
               <selectionEntries>
                 <selectionEntry name="Battle maul" id="69de-4119-3e99-193f" collective="true" hidden="false" import="true" type="upgrade">
                   <constraints>
@@ -17623,7 +17623,7 @@ Feral Surge: Improve this model’s Bonding Knife attacks characteristic by 2 an
                     </profile>
                   </profiles>
                 </selectionEntry>
-                <selectionEntry name="Heavy burst cannon" id="221d-d6de-6608-8928" collective="true" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Heavy burst rifle" id="221d-d6de-6608-8928" collective="true" hidden="false" import="true" type="upgrade">
                   <constraints>
                     <constraint id="f7f4-4c7e-e806-4d23" field="selections" scope="parent" shared="true" type="max" value="1"/>
                     <constraint id="b3a3-0c65-78d1-0940" field="selections" scope="parent" shared="true" type="min" value="1"/>
@@ -17633,7 +17633,7 @@ Feral Surge: Improve this model’s Bonding Knife attacks characteristic by 2 an
                     <infoLink name="Heavy" id="6173-f6ee-dee2-c4a7" hidden="false" targetId="1202-10a8-78e9-4c67" type="rule"/>
                   </infoLinks>
                   <profiles>
-                    <profile name="Heavy burst cannon" id="9c7e-1077-57d1-5c44" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                    <profile name="Heavy burst rifle" id="9c7e-1077-57d1-5c44" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                         <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
@@ -17949,7 +17949,7 @@ Shock Imprint: Each time this unit disembarks, arrives from Reserves, or is set 
                     <constraint id="9dc2-d95c-89a5-e199" field="selections" scope="parent" shared="true" type="min" value="1"/>
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry name="Heavy burst cannon" id="62d5-f40b-d461-7765" hidden="false" import="true" type="upgrade">
+                    <selectionEntry name="Heavy burst rifle" id="62d5-f40b-d461-7765" hidden="false" import="true" type="upgrade">
                       <constraints>
                         <constraint id="fc7c-48b9-8fa2-c1f5" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
@@ -17958,7 +17958,7 @@ Shock Imprint: Each time this unit disembarks, arrives from Reserves, or is set 
                         <infoLink name="Heavy" id="38f2-ae80-53e2-7441" hidden="false" targetId="1202-10a8-78e9-4c67" type="rule"/>
                       </infoLinks>
                       <profiles>
-                        <profile name="Heavy burst cannon" id="be4a-eb25-b038-8abc" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+                        <profile name="Heavy burst rifle" id="be4a-eb25-b038-8abc" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
                           <characteristics>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
@@ -18316,7 +18316,7 @@ Shock Imprint: Each time this unit disembarks, arrives from Reserves, or is set 
         </profile>
         <profile name="Neural Overload (Psychic)" id="fcdd-2fec-ac51-1c22" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Shooting phase, select one enemy unit within 18&quot; and visible to this model. Roll a D6: 1: The Nagi suffers 1 Mortal Wound. 2-5: The target unit subtracts 1 from its hit rolls until the start of the next turn. 6: The target unit suffers D3 Mortal Wounds and subtracts 1 from its hit rolls until the start of the next turn. Leader: This model can be attached to the following units:</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Shooting phase, select one enemy unit within 18&quot; and visible to this model. Roll a D6: 1: This model suffers 1 Mortal Wound. 2-5: The target unit subtracts 1 from its hit rolls until the start of the next turn. 6: The target unit suffers D3 Mortal Wounds and subtracts 1 from its hit rolls until the start of the next turn.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="3b0c-81f3-26a9-14b4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
