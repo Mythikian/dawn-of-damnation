@@ -7898,7 +7898,7 @@ All other **^^Adeptus Custodes**^^ units from your army gain the following abili
         </profile>
         <profile name="Perfect Discipline (Aura)" id="c3c3-6b27-712c-ad5e" hidden="false" typeId="18fc-30d5-1277-ed95" typeName="Master of the Ten Thousand">
           <characteristics>
-            <characteristic name="Ability" typeId="a363-ea73-3f28-f977">Once per phase, all ^^**ADEPTUS CUSTODES**^^ units within 6&quot; may re-roll one Hit or one Save roll.</characteristic>
+            <characteristic name="Ability" typeId="a363-ea73-3f28-f977">Once per phase, all ^^**ADEPTUS CUSTODES**^^ units within 6&quot; may re-roll one Hit roll or one Save roll.</characteristic>
           </characteristics>
         </profile>
       </profiles>

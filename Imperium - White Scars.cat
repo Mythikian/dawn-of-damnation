@@ -2618,7 +2618,7 @@
         </profile>
         <profile name="Attached Unit" id="1bf8-2a0c-395f-c108" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a unit from your army with the Leader ability can be attached to an Outrider Squad, it can be attached to this unit instead. Any CHARACTER that joins this unit gains FLY.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a unit from your army with the Leader ability can be attached to an Outrider Squad, it can be attached to this unit instead. If a character unit from your army with the Leader ability is attached to this unit, it gains the Fly keyword.</characteristic>
           </characteristics>
         </profile>
       </profiles>
