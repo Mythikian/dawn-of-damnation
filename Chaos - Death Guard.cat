@@ -3627,6 +3627,7 @@ While a ^^**Death Guard^^** unit from your army is within 7&quot; of one or more
         <categoryLink name="Nurgle" id="62be-be12-8304-68bd" primary="false" targetId="ed0d-8e2a-225c-2340"/>
         <categoryLink name="Cultists" id="d9b-75af-5f2-8d0a" primary="false" targetId="968f-9957-d230-c10f"/>
         <categoryLink name="Battleline" id="5ffb-98f1-d25e-34bf" hidden="false" primary="true" targetId="e338-111e-d0c6-b687"/>
+        <categoryLink name="Grenades" id="b69f-736e-5c25-4a9f" hidden="false" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
       </categoryLinks>
       <constraints>
         <constraint id="e07c-d154-7b9d-ddfa" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="6"/>

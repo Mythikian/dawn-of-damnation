@@ -10832,6 +10832,7 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
         <categoryLink name="Tzeentch" id="5fde-8965-3cda-f222" hidden="false" primary="false" targetId="b188-114f-6ba5-79a1"/>
         <categoryLink name="Cultists" id="9446-1541-7e4f-5b25" hidden="false" primary="false" targetId="1b94-375f-5a5b-7dc1"/>
         <categoryLink name="Battleline" id="da2c-0901-e2db-c467" hidden="false" primary="true" targetId="e338-111e-d0c6-b687"/>
+        <categoryLink name="Grenades" id="8af7-91e8-7ddb-ac93" hidden="false" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
       </categoryLinks>
       <constraints>
         <constraint id="129d-71cd-fb48-9437" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="6"/>
@@ -11473,10 +11474,10 @@ _Designer’s Note: While this unit contains one or more ^^Pink Horrors^^ models
         </profile>
         <profile name="Madness of Eons" id="3c34-c2e8-71df-252c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, roll a D3. Karlsen and his attached unit gain the ability on all weapons.
-1 – Sustained Hits 1
-2 – Lethal Hits
-3 – Devastating Wounds</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, at the start of your Command phase, roll one D6: until the start of your next Command phase, weapons equipped by models in that unit gain the ability below that corresponds with that roll:
+■ 1-2: [SUSTAINED HITS 1]
+■ 3-4: [LETHAL HITS]
+■ 5-6: [DEVASTATING WOUNDS]</characteristic>
           </characteristics>
         </profile>
         <profile name="Lord of Fate" id="4ff3-b2ea-3027-bcc1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

@@ -6377,7 +6377,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
         </profile>
         <profile name="The Wolf of the Exhaust (Aura)" id="535f-e5c0-8712-91a4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly EMPEROR&apos;S CHILDREN MOUNTED or VEHICLE unit is within 6&quot; of this model, you can re-roll Charge rolls made for that unit.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly EMPEROR&apos;S CHILDREN MOUNTED or EMPEROR&apos;S CHILDREN VEHICLE unit is within 6&quot; of this model, you can re-roll Charge rolls made for that unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Warp-Exhuast Plume" id="f9f7-000c-12f0-c7c6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -9396,7 +9396,7 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
         </profile>
         <profile name="Symphony of Subjugation" id="8119-af09-5937-c6a7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fights phase, select one enemy unit within 12&quot; of this model. That unit must take a Leadership test. If that test is failed, until the end of the phase: That unit cannot use or benefit from Stratagems and subtracts 1 from Hit rolls made by models in that unit. Each time this model makes an attack that targets that unit, add 1 to the Damage characteristic of that attack.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fights phase, select one enemy unit within 12&quot; of this model. That unit must take a Leadership test. If that test is failed, until the end of the phase, that unit cannot use or benefit from Strategems and each time a model in that unit makes an attack, subtract 1 from the hit roll. Addtionally, each time this model makes an attack with a weapon against that unit, improve the Damage characteristic of that weapon by 1.</characteristic>
           </characteristics>
         </profile>
         <profile name="Damaged: 1-8 wounds remaining" id="258d-a8bd-9a71-c789" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -11150,11 +11150,11 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
     <selectionEntry name="Ecstatic Thralls" id="401a-21bc-a1f4-ebbe" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="95f1-52f9-03c3-5ac4" hidden="false" primary="true" targetId="cf47-a0d7-7207-29dc"/>
-        <categoryLink name="Grenades" id="a9d9-4aa9-5bf3-e6f1" hidden="false" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
         <categoryLink name="Chaos" id="2330-b130-416b-78d8" hidden="false" primary="false" targetId="4c00-2578-faf5-6918"/>
         <categoryLink name="Slaanesh" id="b34b-4e1f-85d0-9628" hidden="false" primary="false" targetId="b2a9-ede5-7a83-4da8"/>
         <categoryLink name="Faction: Emperor&apos;s Children" id="e5b8-d51e-4ea8-c8e1" hidden="false" primary="false" targetId="31bb-7d77-943e-94bd"/>
         <categoryLink name="Ecstatic Thralls" id="1dc5-b4eb-0c3b-4a0e" hidden="false" primary="false" targetId="83e5-73c9-b316-86bb"/>
+        <categoryLink name="Grenades" id="d130-2a52-1eff-9eaa" hidden="false" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
       </categoryLinks>
       <constraints>
         <constraint id="106f-d925-b9c3-1b49" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="3"/>
@@ -13851,9 +13851,9 @@ While a unit from your army is Empowered, weapons equipped by models in that uni
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit Advances, until the end of the turn, ranged weapons equipped by models in this unit gain [LETHAL HITS].</characteristic>
           </characteristics>
         </profile>
-        <profile name="Attached Unit" id="fdd1-8827-cc47-aa55" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Symphony of Flight" id="fdd1-8827-cc47-aa55" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">A Leader model attached to this unit gains FLY.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a character unit from your army with the Leader ability is attached to this unit, it gains the Fly keyword.</characteristic>
           </characteristics>
         </profile>
       </profiles>
